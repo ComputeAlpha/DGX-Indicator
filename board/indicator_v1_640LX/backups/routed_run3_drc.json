@@ -1,0 +1,3806 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-19T20:05:11",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.9",
+    "schematic_parity": [],
+    "source": "final.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 99.0,
+                        "y": 97.0
+                    },
+                    "uuid": "17b638fa-d7ac-47cb-be50-348c0534392c"
+                },
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 99.65,
+                        "y": 101.8
+                    },
+                    "uuid": "f2e50d0a-dede-4a14-a6e1-26b9f31477ba"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [+1V1] on B.Cu, length 1.2086 mm",
+                    "pos": {
+                        "x": 199.85,
+                        "y": 111.2086
+                    },
+                    "uuid": "c4af1436-2d68-4c88-8a58-59fbfd6f3ba9"
+                },
+                {
+                    "description": "Pad 65 [+1V1] of U4 on B.Cu",
+                    "pos": {
+                        "x": 201.45,
+                        "y": 107.8
+                    },
+                    "uuid": "3ca3f76e-fc5c-4cd4-8fc0-8dc84330dd50"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 9 [/EXT1_DATA] of U5 on B.Cu",
+                    "pos": {
+                        "x": 158.375,
+                        "y": 104.3
+                    },
+                    "uuid": "75f29678-dc55-4a9b-b13e-26b6ae8a5d82"
+                },
+                {
+                    "description": "Pad 1 [/EXT1_DATA] of U4 on B.Cu",
+                    "pos": {
+                        "x": 202.6,
+                        "y": 100.65
+                    },
+                    "uuid": "dfd257f7-9b59-434e-bfa5-f075cb26cfee"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 12 [/EXT2_DATA] of U5 on B.Cu",
+                    "pos": {
+                        "x": 158.375,
+                        "y": 106.25
+                    },
+                    "uuid": "33665b23-10c1-434b-8d42-5f6a7757b60a"
+                },
+                {
+                    "description": "Pad 2 [/EXT2_DATA] of U4 on B.Cu",
+                    "pos": {
+                        "x": 203.0,
+                        "y": 100.65
+                    },
+                    "uuid": "f8cba327-a442-47f7-bdeb-1a0152309e16"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [/LED_PWR_EN] of U2 on B.Cu",
+                    "pos": {
+                        "x": 187.574999,
+                        "y": 110.355
+                    },
+                    "uuid": "a6f7a1ce-c9ec-46d0-8701-c4e5ff3e0769"
+                },
+                {
+                    "description": "Track [/LED_PWR_EN] on B.Cu, length 1.1830 mm",
+                    "pos": {
+                        "x": 186.3055,
+                        "y": 107.9398
+                    },
+                    "uuid": "051082bd-21dd-412c-b3cb-ea765bd96c2c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [Net-(U4-VREG_AVDD)] on B.Cu, length 0.0832 mm",
+                    "pos": {
+                        "x": 199.9443,
+                        "y": 108.3244
+                    },
+                    "uuid": "cf227168-0737-486e-ac8c-864c7682f410"
+                },
+                {
+                    "description": "Pad 2 [Net-(U4-VREG_AVDD)] of R6 on B.Cu",
+                    "pos": {
+                        "x": 197.891194,
+                        "y": 108.225285
+                    },
+                    "uuid": "b3c01bd1-472d-40ab-9738-51a956cf5ef5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [Net-(U4-VREG_LX)] of L1 on B.Cu",
+                    "pos": {
+                        "x": 198.35,
+                        "y": 110.0
+                    },
+                    "uuid": "e1ed60f0-ff64-4335-a39a-7014faa67930"
+                },
+                {
+                    "description": "Pad 63 [Net-(U4-VREG_LX)] of U4 on B.Cu",
+                    "pos": {
+                        "x": 201.45,
+                        "y": 108.6
+                    },
+                    "uuid": "94499dd9-1d28-493f-a6cd-daf02b0f631f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(U4-USB_DP)] of R8 on B.Cu",
+                    "pos": {
+                        "x": 167.840982,
+                        "y": 101.894642
+                    },
+                    "uuid": "45618e13-7e80-4b05-b069-3e451a695f6a"
+                },
+                {
+                    "description": "Pad 67 [Net-(U4-USB_DP)] of U4 on B.Cu",
+                    "pos": {
+                        "x": 201.45,
+                        "y": 107.0
+                    },
+                    "uuid": "1664dd1f-9306-4289-893f-bfaf63d7f920"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/MCU/QSPI_SS] of R9 on B.Cu",
+                    "pos": {
+                        "x": 195.225133,
+                        "y": 101.488951
+                    },
+                    "uuid": "9d5dcfe0-3892-4fad-b33d-647eb121d9f8"
+                },
+                {
+                    "description": "Pad 75 [/MCU/QSPI_SS] of U4 on B.Cu",
+                    "pos": {
+                        "x": 201.45,
+                        "y": 103.8
+                    },
+                    "uuid": "bf6eb81d-d2c0-44ea-9e41-d8f3c2aa9338"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(R9-Pad2)] of R9 on B.Cu",
+                    "pos": {
+                        "x": 195.225133,
+                        "y": 102.508951
+                    },
+                    "uuid": "2f1fbc20-1438-4997-830d-7398dd54c652"
+                },
+                {
+                    "description": "Track [Net-(R9-Pad2)] on B.Cu, length 4.1500 mm",
+                    "pos": {
+                        "x": 165.1068,
+                        "y": 107.2873
+                    },
+                    "uuid": "b517076e-8896-48d3-9d04-2743c9b2e0f4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 5 [/Power_USB/VBUS_CONN] of U1 on B.Cu",
+                    "pos": {
+                        "x": 170.435904,
+                        "y": 103.095847
+                    },
+                    "uuid": "952d52a1-39c4-4473-a12d-f2e2d65fb10f"
+                },
+                {
+                    "description": "Zone [/Power_USB/VBUS_CONN] on B.Cu, priority 10",
+                    "pos": {
+                        "x": 177.695,
+                        "y": 108.905
+                    },
+                    "uuid": "51d966f2-061a-41b7-b067-261c0567aaae"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 99.0,
+                        "y": 97.0
+                    },
+                    "uuid": "17b638fa-d7ac-47cb-be50-348c0534392c"
+                },
+                {
+                    "description": "Pad 2 [GND] of C18 on B.Cu",
+                    "pos": {
+                        "x": 213.631427,
+                        "y": 109.888468
+                    },
+                    "uuid": "8fecee57-6d78-4b1b-b3ec-14e99ae305d6"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 99.0,
+                        "y": 97.0
+                    },
+                    "uuid": "17b638fa-d7ac-47cb-be50-348c0534392c"
+                },
+                {
+                    "description": "Pad 2 [GND] of U3 on B.Cu",
+                    "pos": {
+                        "x": 188.233754,
+                        "y": 103.088083
+                    },
+                    "uuid": "c6164f8e-255f-42ae-8bcb-46e8b0885894"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of Y1",
+                    "pos": {
+                        "x": 216.474593,
+                        "y": 102.731136
+                    },
+                    "uuid": "0fa11bec-81c5-4321-9f91-0605a21155fc"
+                },
+                {
+                    "description": "Pad 4 [GND] of Y1 on B.Cu",
+                    "pos": {
+                        "x": 217.324593,
+                        "y": 103.831136
+                    },
+                    "uuid": "e1d42c58-93d4-4afb-83f8-b76dd65bf9ec"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of Y1",
+                    "pos": {
+                        "x": 216.474593,
+                        "y": 102.731136
+                    },
+                    "uuid": "0fa11bec-81c5-4321-9f91-0605a21155fc"
+                },
+                {
+                    "description": "Pad 3 [Net-(C29-Pad1)] of Y1 on B.Cu",
+                    "pos": {
+                        "x": 217.324593,
+                        "y": 101.631136
+                    },
+                    "uuid": "840ceee5-cd87-4cf5-a886-469ef82e6322"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of Y1",
+                    "pos": {
+                        "x": 216.474593,
+                        "y": 102.731136
+                    },
+                    "uuid": "0fa11bec-81c5-4321-9f91-0605a21155fc"
+                },
+                {
+                    "description": "Pad 1 [Net-(U4-XIN)] of Y1 on B.Cu",
+                    "pos": {
+                        "x": 215.624593,
+                        "y": 103.831136
+                    },
+                    "uuid": "26503c3d-9693-4c66-ac2d-18bbf8be7e16"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of Y1",
+                    "pos": {
+                        "x": 216.474593,
+                        "y": 102.731136
+                    },
+                    "uuid": "0fa11bec-81c5-4321-9f91-0605a21155fc"
+                },
+                {
+                    "description": "Pad 2 [GND] of Y1 on B.Cu",
+                    "pos": {
+                        "x": 215.624593,
+                        "y": 101.631136
+                    },
+                    "uuid": "1a94aaef-177b-4bf1-ada6-4a6d9038a835"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'STAT' on B.Silkscreen",
+                    "pos": {
+                        "x": 216.328108,
+                        "y": 99.489717
+                    },
+                    "uuid": "a4fe7b5b-15f0-4e35-8484-0233507b1a86"
+                },
+                {
+                    "description": "Pad 1 [GND] of D2 on B.Cu",
+                    "pos": {
+                        "x": 217.278108,
+                        "y": 99.939717
+                    },
+                    "uuid": "09f5c759-1e82-4951-b63e-3847b59a0548"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of D2 on B.Silkscreen",
+                    "pos": {
+                        "x": 218.378108,
+                        "y": 99.939717
+                    },
+                    "uuid": "8c2d0afd-dc51-49cb-a015-1c1b84778272"
+                },
+                {
+                    "description": "Pad 2 [Net-(D2-RED_A)] of R12 on B.Cu",
+                    "pos": {
+                        "x": 218.67794,
+                        "y": 99.916291
+                    },
+                    "uuid": "1f14c082-8b5d-4709-992e-748a1e2cc969"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'STAT' on B.Silkscreen",
+                    "pos": {
+                        "x": 216.328108,
+                        "y": 99.489717
+                    },
+                    "uuid": "a4fe7b5b-15f0-4e35-8484-0233507b1a86"
+                },
+                {
+                    "description": "Pad 2 [GND] of D2 on B.Cu",
+                    "pos": {
+                        "x": 217.278108,
+                        "y": 99.039717
+                    },
+                    "uuid": "8916979b-a9b3-46ee-a98d-e3e4c71c91d3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'STAT' on B.Silkscreen",
+                    "pos": {
+                        "x": 216.328108,
+                        "y": 99.489717
+                    },
+                    "uuid": "a4fe7b5b-15f0-4e35-8484-0233507b1a86"
+                },
+                {
+                    "description": "Pad 3 [Net-(D2-RED_A)] of D2 on B.Cu",
+                    "pos": {
+                        "x": 215.378108,
+                        "y": 99.039717
+                    },
+                    "uuid": "90fd5eac-ff82-466c-895f-531c826ee5a0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'STAT' on B.Silkscreen",
+                    "pos": {
+                        "x": 216.328108,
+                        "y": 99.489717
+                    },
+                    "uuid": "a4fe7b5b-15f0-4e35-8484-0233507b1a86"
+                },
+                {
+                    "description": "Pad 4 [Net-(D2-GRN_A)] of D2 on B.Cu",
+                    "pos": {
+                        "x": 215.378108,
+                        "y": 99.939717
+                    },
+                    "uuid": "5fb2c9e1-c664-453d-a4cb-002c650739f7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U4",
+                    "pos": {
+                        "x": 206.4,
+                        "y": 105.6
+                    },
+                    "uuid": "dbf286e3-4a56-41e0-8d14-ebeb247ac1fe"
+                },
+                {
+                    "description": "Pad 81 [GND] of U4 on B.Cu",
+                    "pos": {
+                        "x": 206.4,
+                        "y": 105.6
+                    },
+                    "uuid": "75ae9d76-6e52-476f-85e3-1430959953d9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of L1",
+                    "pos": {
+                        "x": 199.1,
+                        "y": 110.0
+                    },
+                    "uuid": "5311cc42-5716-499d-bc33-2d76807cfe60"
+                },
+                {
+                    "description": "Pad 1 [Net-(U4-VREG_LX)] of L1 on B.Cu",
+                    "pos": {
+                        "x": 198.35,
+                        "y": 110.0
+                    },
+                    "uuid": "e1ed60f0-ff64-4335-a39a-7014faa67930"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of L1",
+                    "pos": {
+                        "x": 199.1,
+                        "y": 110.0
+                    },
+                    "uuid": "5311cc42-5716-499d-bc33-2d76807cfe60"
+                },
+                {
+                    "description": "Pad 2 [+1V1] of L1 on B.Cu",
+                    "pos": {
+                        "x": 199.85,
+                        "y": 110.0
+                    },
+                    "uuid": "fd8c5ca3-4644-4764-b973-25632d22ebc5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U2",
+                    "pos": {
+                        "x": 188.524999,
+                        "y": 110.605
+                    },
+                    "uuid": "29e2181c-439c-42d1-88df-1c262379cb54"
+                },
+                {
+                    "description": "Pad 9 [GND] of U2 on B.Cu",
+                    "pos": {
+                        "x": 188.524999,
+                        "y": 110.605
+                    },
+                    "uuid": "bed53261-57e1-4f4e-8061-c48fb76634ac"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U2",
+                    "pos": {
+                        "x": 188.524999,
+                        "y": 110.605
+                    },
+                    "uuid": "29e2181c-439c-42d1-88df-1c262379cb54"
+                },
+                {
+                    "description": "Pad 6 [Net-(U2-CT)] of U2 on B.Cu",
+                    "pos": {
+                        "x": 189.474999,
+                        "y": 110.355
+                    },
+                    "uuid": "641d9b70-25fc-4610-8c89-2732c1dcb13a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U2",
+                    "pos": {
+                        "x": 188.524999,
+                        "y": 110.605
+                    },
+                    "uuid": "29e2181c-439c-42d1-88df-1c262379cb54"
+                },
+                {
+                    "description": "Pad 7 [+5V] of U2 on B.Cu",
+                    "pos": {
+                        "x": 189.474999,
+                        "y": 110.855
+                    },
+                    "uuid": "84da5773-4872-45f5-8e9a-31c460f3736f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U2",
+                    "pos": {
+                        "x": 188.524999,
+                        "y": 110.605
+                    },
+                    "uuid": "29e2181c-439c-42d1-88df-1c262379cb54"
+                },
+                {
+                    "description": "Pad 3 [/LED_PWR_EN] of U2 on B.Cu",
+                    "pos": {
+                        "x": 187.574999,
+                        "y": 110.355
+                    },
+                    "uuid": "a6f7a1ce-c9ec-46d0-8701-c4e5ff3e0769"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U2",
+                    "pos": {
+                        "x": 188.524999,
+                        "y": 110.605
+                    },
+                    "uuid": "29e2181c-439c-42d1-88df-1c262379cb54"
+                },
+                {
+                    "description": "Pad 2 [VBUS] of U2 on B.Cu",
+                    "pos": {
+                        "x": 187.574999,
+                        "y": 110.855
+                    },
+                    "uuid": "42922f25-d366-422e-9b86-80e5716942c9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U3",
+                    "pos": {
+                        "x": 187.096254,
+                        "y": 103.088083
+                    },
+                    "uuid": "58391979-c012-46eb-b7c6-aee86f593827"
+                },
+                {
+                    "description": "Pad 2 [GND] of U3 on B.Cu",
+                    "pos": {
+                        "x": 188.233754,
+                        "y": 103.088083
+                    },
+                    "uuid": "c6164f8e-255f-42ae-8bcb-46e8b0885894"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of J1",
+                    "pos": {
+                        "x": 172.945,
+                        "y": 110.605
+                    },
+                    "uuid": "0b225ddf-384e-4f40-8957-fb7e0d5665f7"
+                },
+                {
+                    "description": "Pad 2 [/USB_DM] of J1 on B.Cu",
+                    "pos": {
+                        "x": 172.745,
+                        "y": 110.605
+                    },
+                    "uuid": "c48483e0-b74f-4d18-84ef-5b7f99e59ac4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U1",
+                    "pos": {
+                        "x": 171.573404,
+                        "y": 103.095847
+                    },
+                    "uuid": "4bc55fd4-73cf-4e1a-baa2-39e88cc1f718"
+                },
+                {
+                    "description": "Pad 2 [GND] of U1 on B.Cu",
+                    "pos": {
+                        "x": 172.710904,
+                        "y": 103.095847
+                    },
+                    "uuid": "ffcbc176-5429-41e9-8efd-4b2df58061b9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U1",
+                    "pos": {
+                        "x": 171.573404,
+                        "y": 103.095847
+                    },
+                    "uuid": "4bc55fd4-73cf-4e1a-baa2-39e88cc1f718"
+                },
+                {
+                    "description": "Pad 5 [/Power_USB/VBUS_CONN] of U1 on B.Cu",
+                    "pos": {
+                        "x": 170.435904,
+                        "y": 103.095847
+                    },
+                    "uuid": "952d52a1-39c4-4473-a12d-f2e2d65fb10f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D182",
+                    "pos": {
+                        "x": 140.0,
+                        "y": 111.2
+                    },
+                    "uuid": "00250720-5815-4e46-82e4-512a86277941"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D561",
+                    "pos": {
+                        "x": 212.0,
+                        "y": 101.6
+                    },
+                    "uuid": "0041faa2-6b70-47a5-a936-5ccc68ba7748"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D475",
+                    "pos": {
+                        "x": 207.2,
+                        "y": 100.0
+                    },
+                    "uuid": "01d3c661-26a4-4894-a768-d89729d1dfef"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D537",
+                    "pos": {
+                        "x": 221.6,
+                        "y": 101.6
+                    },
+                    "uuid": "01d3cd32-9727-4d3f-8fbf-5c044758f4d7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D327",
+                    "pos": {
+                        "x": 194.4,
+                        "y": 104.8
+                    },
+                    "uuid": "0294d7fc-d6a6-4629-9041-ec4605d325e0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D551",
+                    "pos": {
+                        "x": 184.8,
+                        "y": 101.6
+                    },
+                    "uuid": "03f83eca-fb1a-4059-8c53-6e5a9ceaa0a0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D469",
+                    "pos": {
+                        "x": 173.6,
+                        "y": 100.0
+                    },
+                    "uuid": "042749bf-0f18-4c90-8292-1d24ba3d7327"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D141",
+                    "pos": {
+                        "x": 106.4,
+                        "y": 100.0
+                    },
+                    "uuid": "04356246-d798-4dad-8e1e-79e22328a43b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D383",
+                    "pos": {
+                        "x": 202.4,
+                        "y": 106.4
+                    },
+                    "uuid": "0457d3ca-00a8-40fb-90cd-9b1cf0053e21"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D458",
+                    "pos": {
+                        "x": 184.8,
+                        "y": 100.0
+                    },
+                    "uuid": "04743eeb-3fb9-4f88-8600-91dccf85eb0c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D281",
+                    "pos": {
+                        "x": 114.4,
+                        "y": 109.6
+                    },
+                    "uuid": "04855c6e-c0a5-4427-8bb4-2b537808b566"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D594",
+                    "pos": {
+                        "x": 191.2,
+                        "y": 109.6
+                    },
+                    "uuid": "049e96c4-6df9-4f28-8c1b-dd65a827f25a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D423",
+                    "pos": {
+                        "x": 202.4,
+                        "y": 103.2
+                    },
+                    "uuid": "066e0e36-75b8-4927-8210-b8aeb226a785"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D642",
+                    "pos": {
+                        "x": 196.0,
+                        "y": 108.0
+                    },
+                    "uuid": "06b01bc3-0a43-421d-b6d0-42d0a185b20f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D593",
+                    "pos": {
+                        "x": 175.2,
+                        "y": 109.6
+                    },
+                    "uuid": "07679fff-26f5-4157-a5c9-1add4d915d3b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D18",
+                    "pos": {
+                        "x": 141.6,
+                        "y": 104.8
+                    },
+                    "uuid": "07e91afe-8a00-4df7-b81e-15f753851557"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D640",
+                    "pos": {
+                        "x": 165.6,
+                        "y": 108.0
+                    },
+                    "uuid": "0831a380-64e2-4d7c-b2ce-0eebf51b3ab7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D506",
+                    "pos": {
+                        "x": 202.4,
+                        "y": 111.2
+                    },
+                    "uuid": "0a569f4b-427e-41df-8a74-329f480642cf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D329",
+                    "pos": {
+                        "x": 224.8,
+                        "y": 104.8
+                    },
+                    "uuid": "0afe90cd-8681-4e07-9939-36e8f40db9c6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D559",
+                    "pos": {
+                        "x": 181.6,
+                        "y": 101.6
+                    },
+                    "uuid": "0b6224f7-de9e-4e49-81c4-0eb195063868"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D389",
+                    "pos": {
+                        "x": 173.6,
+                        "y": 106.4
+                    },
+                    "uuid": "0bf4dbc4-dae5-4962-af9d-265c656690ae"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D350",
+                    "pos": {
+                        "x": 200.8,
+                        "y": 104.8
+                    },
+                    "uuid": "0c588a84-8118-4a49-adb1-f891b5aed146"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D557",
+                    "pos": {
+                        "x": 213.6,
+                        "y": 101.6
+                    },
+                    "uuid": "0c851032-5ad1-4c43-b000-fc3b0bc39136"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D302",
+                    "pos": {
+                        "x": 140.0,
+                        "y": 108.0
+                    },
+                    "uuid": "0c987c22-2fc2-4a02-9a62-e3b06046ff54"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D481",
+                    "pos": {
+                        "x": 178.4,
+                        "y": 100.0
+                    },
+                    "uuid": "0cc8af52-c985-453d-bfce-95f64ada87ed"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D472",
+                    "pos": {
+                        "x": 221.6,
+                        "y": 100.0
+                    },
+                    "uuid": "0d1f72c1-ebf6-4337-b926-0dd486afd6ee"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D70",
+                    "pos": {
+                        "x": 125.6,
+                        "y": 106.4
+                    },
+                    "uuid": "0dcad41a-6308-4ee6-b3c3-f31f367b2544"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D553",
+                    "pos": {
+                        "x": 215.2,
+                        "y": 101.6
+                    },
+                    "uuid": "0e1be8e2-3324-49ad-8da0-1427811edfe7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D445",
+                    "pos": {
+                        "x": 164.0,
+                        "y": 100.0
+                    },
+                    "uuid": "0e65c5d6-36fc-4acb-a9c9-b7b7dd130d73"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D162",
+                    "pos": {
+                        "x": 130.4,
+                        "y": 100.0
+                    },
+                    "uuid": "0f07f1b0-0d57-4cc1-8e25-75b68c854137"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D607",
+                    "pos": {
+                        "x": 194.4,
+                        "y": 108.0
+                    },
+                    "uuid": "0f6e915d-7a05-481b-8c3e-e5d4168ca4bd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D563",
+                    "pos": {
+                        "x": 180.0,
+                        "y": 101.6
+                    },
+                    "uuid": "0fe597fb-e5dc-4960-baa2-20ca22380e38"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D547",
+                    "pos": {
+                        "x": 186.4,
+                        "y": 101.6
+                    },
+                    "uuid": "1042172c-1abb-4495-b032-c646f49bee08"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D220",
+                    "pos": {
+                        "x": 109.6,
+                        "y": 101.6
+                    },
+                    "uuid": "10ae815e-9814-4182-8904-b3ba017131a0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D453",
+                    "pos": {
+                        "x": 167.2,
+                        "y": 100.0
+                    },
+                    "uuid": "10e67aa4-497a-4e3a-99d3-9570eb47cdef"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D419",
+                    "pos": {
+                        "x": 200.8,
+                        "y": 103.2
+                    },
+                    "uuid": "1111fdd3-0ccb-4854-85af-6487fb396b59"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D397",
+                    "pos": {
+                        "x": 176.8,
+                        "y": 106.4
+                    },
+                    "uuid": "1116f9fc-3e6b-4859-b678-27fc8e23ebfb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D556",
+                    "pos": {
+                        "x": 167.2,
+                        "y": 101.6
+                    },
+                    "uuid": "1127d0de-70eb-452f-a9f8-7dbf31ebfe1f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D353",
+                    "pos": {
+                        "x": 215.2,
+                        "y": 104.8
+                    },
+                    "uuid": "1178e459-d21b-472b-b573-fb6c6dfe43b9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D479",
+                    "pos": {
+                        "x": 208.8,
+                        "y": 100.0
+                    },
+                    "uuid": "11be8cd0-1c99-4181-8a45-f8a27a2658e7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D191",
+                    "pos": {
+                        "x": 120.8,
+                        "y": 111.2
+                    },
+                    "uuid": "11c27119-f344-4af3-bf3a-acd5d3f7749b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D22",
+                    "pos": {
+                        "x": 140.0,
+                        "y": 104.8
+                    },
+                    "uuid": "12cfaff1-22b4-4182-b4ed-b285ec3ba970"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D400",
+                    "pos": {
+                        "x": 224.8,
+                        "y": 106.4
+                    },
+                    "uuid": "1369c203-c814-4767-bd32-09b54cf3f14b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D477",
+                    "pos": {
+                        "x": 176.8,
+                        "y": 100.0
+                    },
+                    "uuid": "137ac02a-8476-4249-a346-37e9edcf7ca3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D221",
+                    "pos": {
+                        "x": 156.0,
+                        "y": 101.6
+                    },
+                    "uuid": "13a2b03c-690d-44aa-80ed-33d28aa2ab5b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D43",
+                    "pos": {
+                        "x": 116.0,
+                        "y": 104.8
+                    },
+                    "uuid": "14b0df44-7b52-4abd-b40e-2900193d792b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D77",
+                    "pos": {
+                        "x": 112.8,
+                        "y": 106.4
+                    },
+                    "uuid": "15911833-b343-4bea-bdf7-42da8674e5a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D312",
+                    "pos": {
+                        "x": 104.8,
+                        "y": 108.0
+                    },
+                    "uuid": "16158e66-4a6a-45e7-a7d8-4f6a77769d15"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D196",
+                    "pos": {
+                        "x": 103.2,
+                        "y": 111.2
+                    },
+                    "uuid": "168b4d72-55f7-4fbf-821a-a9d6ffb45307"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D299",
+                    "pos": {
+                        "x": 125.6,
+                        "y": 108.0
+                    },
+                    "uuid": "16ad4892-000c-4a9a-86a3-a86b2f9cadcf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D571",
+                    "pos": {
+                        "x": 197.6,
+                        "y": 109.6
+                    },
+                    "uuid": "170ba0eb-5c06-49e0-aaed-c0b6863e6345"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D637",
+                    "pos": {
+                        "x": 213.6,
+                        "y": 108.0
+                    },
+                    "uuid": "17a81f7f-cdd1-40f9-8820-c119008368cd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D153",
+                    "pos": {
+                        "x": 111.2,
+                        "y": 100.0
+                    },
+                    "uuid": "1824bb9a-d0c8-45ff-86aa-37afe54bfc50"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D465",
+                    "pos": {
+                        "x": 172.0,
+                        "y": 100.0
+                    },
+                    "uuid": "18feb82d-4f2c-4004-a9db-25b6010ea412"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D185",
+                    "pos": {
+                        "x": 154.4,
+                        "y": 111.2
+                    },
+                    "uuid": "19003350-d9c8-4e27-b9ba-abc8ee726908"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D60",
+                    "pos": {
+                        "x": 152.8,
+                        "y": 106.4
+                    },
+                    "uuid": "19ccfd4a-c2ee-4086-95c9-ce817066d1ef"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D470",
+                    "pos": {
+                        "x": 189.6,
+                        "y": 100.0
+                    },
+                    "uuid": "1b31ac12-ef7f-415e-84c4-0826bade8ab7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D503",
+                    "pos": {
+                        "x": 188.0,
+                        "y": 111.2
+                    },
+                    "uuid": "1ce479d1-8fcc-4693-a0c7-b355be933a85"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D552",
+                    "pos": {
+                        "x": 168.8,
+                        "y": 101.6
+                    },
+                    "uuid": "1ce692f2-07b7-4369-a420-69c478343f61"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D485",
+                    "pos": {
+                        "x": 226.4,
+                        "y": 111.2
+                    },
+                    "uuid": "1d8d0e26-ba0b-4b1b-92e0-42dc1e2f6cbc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D83",
+                    "pos": {
+                        "x": 146.4,
+                        "y": 106.4
+                    },
+                    "uuid": "1de85217-464d-4959-abe4-dba45a144a50"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D526",
+                    "pos": {
+                        "x": 210.4,
+                        "y": 101.6
+                    },
+                    "uuid": "1dee9ad8-271c-4a17-b6b8-a23f5cd4dde5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D197",
+                    "pos": {
+                        "x": 149.6,
+                        "y": 111.2
+                    },
+                    "uuid": "1e274300-f6fd-465b-8d64-3b890183159c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D216",
+                    "pos": {
+                        "x": 111.2,
+                        "y": 101.6
+                    },
+                    "uuid": "1e440a09-8d72-4d57-b3a9-340d72520e6b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D321",
+                    "pos": {
+                        "x": 148.0,
+                        "y": 108.0
+                    },
+                    "uuid": "1ebb62c2-be8f-40b9-9d80-81015d3e5edd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D486",
+                    "pos": {
+                        "x": 210.4,
+                        "y": 111.2
+                    },
+                    "uuid": "1ed4a21c-3674-4123-a9be-7c03dbe15fb4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D577",
+                    "pos": {
+                        "x": 168.8,
+                        "y": 109.6
+                    },
+                    "uuid": "1eff323d-9e41-43e8-9730-e8c5a20924ee"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D171",
+                    "pos": {
+                        "x": 128.8,
+                        "y": 111.2
+                    },
+                    "uuid": "1f67116a-9422-4fbf-a6f6-22fcdaf127d1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D610",
+                    "pos": {
+                        "x": 208.8,
+                        "y": 108.0
+                    },
+                    "uuid": "1f96c4e2-0a18-4069-9865-1e83a28ce237"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D5",
+                    "pos": {
+                        "x": 162.4,
+                        "y": 104.8
+                    },
+                    "uuid": "1fcf2986-f815-4fcb-9b39-a23456845567"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D643",
+                    "pos": {
+                        "x": 180.0,
+                        "y": 108.0
+                    },
+                    "uuid": "20c32060-6711-444c-b861-7de53e7adde3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D433",
+                    "pos": {
+                        "x": 175.2,
+                        "y": 103.2
+                    },
+                    "uuid": "2127610b-6ebe-4773-9ac4-84288e9a8394"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D368",
+                    "pos": {
+                        "x": 212.0,
+                        "y": 106.4
+                    },
+                    "uuid": "21a88556-66be-4f0f-b5fd-a14ddc9caccc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D155",
+                    "pos": {
+                        "x": 143.2,
+                        "y": 100.0
+                    },
+                    "uuid": "228f9755-7668-4e82-b054-8f46ecc1c869"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D50",
+                    "pos": {
+                        "x": 117.6,
+                        "y": 106.4
+                    },
+                    "uuid": "22c9faf1-70c5-4d33-96fd-fb2e9ef3508d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D205",
+                    "pos": {
+                        "x": 162.4,
+                        "y": 101.6
+                    },
+                    "uuid": "22fe927b-2d98-4b59-94d7-39882586d707"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D615",
+                    "pos": {
+                        "x": 191.2,
+                        "y": 108.0
+                    },
+                    "uuid": "230d09a6-ac66-4e39-80c5-6dfb7b173d10"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D317",
+                    "pos": {
+                        "x": 149.6,
+                        "y": 108.0
+                    },
+                    "uuid": "2324af52-3fd4-41ef-901d-d5bc02e0e7b6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D534",
+                    "pos": {
+                        "x": 207.2,
+                        "y": 101.6
+                    },
+                    "uuid": "234fe930-d16b-48f8-b6b1-6eef13918097"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D105",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 103.2
+                    },
+                    "uuid": "23892105-c2fd-4af4-98ee-5b9fcbdbf8e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D232",
+                    "pos": {
+                        "x": 104.8,
+                        "y": 101.6
+                    },
+                    "uuid": "23f0b07e-2f32-4571-8ed4-6497f22ffc13"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D305",
+                    "pos": {
+                        "x": 154.4,
+                        "y": 108.0
+                    },
+                    "uuid": "243a088d-4bf8-43dc-b273-1a59befbc731"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D250",
+                    "pos": {
+                        "x": 117.6,
+                        "y": 109.6
+                    },
+                    "uuid": "24bbf021-1249-4a14-a06b-76fa5c39a357"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D422",
+                    "pos": {
+                        "x": 186.4,
+                        "y": 103.2
+                    },
+                    "uuid": "25461f28-de02-407f-b8a3-5c288f16a094"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D290",
+                    "pos": {
+                        "x": 144.8,
+                        "y": 108.0
+                    },
+                    "uuid": "256c0581-f053-4591-915d-a06c53cca73e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D94",
+                    "pos": {
+                        "x": 119.2,
+                        "y": 103.2
+                    },
+                    "uuid": "25a37819-aea0-43d4-98bb-c9a70bfb412b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D93",
+                    "pos": {
+                        "x": 103.2,
+                        "y": 103.2
+                    },
+                    "uuid": "25ed5db4-4f5f-4c40-9219-ca86a119d8da"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D132",
+                    "pos": {
+                        "x": 149.6,
+                        "y": 100.0
+                    },
+                    "uuid": "26097c67-f0fb-47e7-a114-48674d68cfd1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D38",
+                    "pos": {
+                        "x": 133.6,
+                        "y": 104.8
+                    },
+                    "uuid": "27553be0-9313-42dd-9bdd-e70fb7f204b2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D558",
+                    "pos": {
+                        "x": 197.6,
+                        "y": 101.6
+                    },
+                    "uuid": "27df0410-a24e-4c14-9aef-eeec6ee9bd54"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D432",
+                    "pos": {
+                        "x": 221.6,
+                        "y": 103.2
+                    },
+                    "uuid": "29e61ed7-53fa-41d7-bcde-95801b9ce884"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D385",
+                    "pos": {
+                        "x": 172.0,
+                        "y": 106.4
+                    },
+                    "uuid": "2a33e549-339d-43c4-bbda-8a5654653281"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D451",
+                    "pos": {
+                        "x": 197.6,
+                        "y": 100.0
+                    },
+                    "uuid": "2a5eb9d8-ab9f-4919-b21d-0e831e478789"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D92",
+                    "pos": {
+                        "x": 149.6,
+                        "y": 103.2
+                    },
+                    "uuid": "2a780d41-05c6-4dac-8096-2511840b7083"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D566",
+                    "pos": {
+                        "x": 180.0,
+                        "y": 109.6
+                    },
+                    "uuid": "2a7ee8fb-2ef4-4cef-971d-b532e955998f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D581",
+                    "pos": {
+                        "x": 170.4,
+                        "y": 109.6
+                    },
+                    "uuid": "2ac1a0cf-2b95-45ca-a5c3-68389282fa5a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D425",
+                    "pos": {
+                        "x": 172.0,
+                        "y": 103.2
+                    },
+                    "uuid": "2b67e18a-50ca-4fbc-b12a-ad67192d665c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D378",
+                    "pos": {
+                        "x": 184.8,
+                        "y": 106.4
+                    },
+                    "uuid": "2b987a07-67d1-475e-ae9c-3f3fa2db4ec0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D264",
+                    "pos": {
+                        "x": 154.4,
+                        "y": 109.6
+                    },
+                    "uuid": "2c4137f2-c491-477a-83ca-032e2154763d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D579",
+                    "pos": {
+                        "x": 200.8,
+                        "y": 109.6
+                    },
+                    "uuid": "2c9c20c9-2cd6-4603-b676-93fc26593728"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D519",
+                    "pos": {
+                        "x": 181.6,
+                        "y": 111.2
+                    },
+                    "uuid": "2cb5c158-421a-4bc2-8da1-2cbe5557a99b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D115",
+                    "pos": {
+                        "x": 143.2,
+                        "y": 103.2
+                    },
+                    "uuid": "2ce8c771-a876-40fd-bc5c-89a0500e2dd7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D123",
+                    "pos": {
+                        "x": 146.4,
+                        "y": 103.2
+                    },
+                    "uuid": "2d038767-2aae-4f15-b4f2-e6f338ac2f93"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D314",
+                    "pos": {
+                        "x": 135.2,
+                        "y": 108.0
+                    },
+                    "uuid": "2dce7ec1-75a1-4752-920b-78ba85ddb162"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D336",
+                    "pos": {
+                        "x": 175.2,
+                        "y": 104.8
+                    },
+                    "uuid": "2e1c6ae8-0946-464e-b041-b9723712b943"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D59",
+                    "pos": {
+                        "x": 136.8,
+                        "y": 106.4
+                    },
+                    "uuid": "2e8f176e-51b7-4261-8b81-0f62f4d3a783"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D55",
+                    "pos": {
+                        "x": 135.2,
+                        "y": 106.4
+                    },
+                    "uuid": "2eab1122-c935-4471-a6c5-59539c2c3c3e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D366",
+                    "pos": {
+                        "x": 180.0,
+                        "y": 106.4
+                    },
+                    "uuid": "2fa6d81d-f8d4-47cf-ad11-38b1db86c6e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D165",
+                    "pos": {
+                        "x": 162.4,
+                        "y": 111.2
+                    },
+                    "uuid": "2ffb5bc4-d80c-4df2-a80d-69506d23af00"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D177",
+                    "pos": {
+                        "x": 157.6,
+                        "y": 111.2
+                    },
+                    "uuid": "3026141d-4929-474e-81e3-a51097d7f125"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D332",
+                    "pos": {
+                        "x": 176.8,
+                        "y": 104.8
+                    },
+                    "uuid": "30304dc9-9aea-438a-bbca-6c2185ca87ff"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D367",
+                    "pos": {
+                        "x": 196.0,
+                        "y": 106.4
+                    },
+                    "uuid": "30b5c63c-e8d0-4cda-951f-7ea4bf14dfd1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D319",
+                    "pos": {
+                        "x": 117.6,
+                        "y": 108.0
+                    },
+                    "uuid": "315c6e54-f92a-45d0-98ee-2b58ba266d3c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D356",
+                    "pos": {
+                        "x": 167.2,
+                        "y": 104.8
+                    },
+                    "uuid": "31b35a23-a985-4dac-a94e-f399e35da8d0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D298",
+                    "pos": {
+                        "x": 141.6,
+                        "y": 108.0
+                    },
+                    "uuid": "31c8e00c-3770-4728-bb09-dfb7b9365ab7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D303",
+                    "pos": {
+                        "x": 124.0,
+                        "y": 108.0
+                    },
+                    "uuid": "329c0eec-9249-4177-bd6e-75e796440734"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D554",
+                    "pos": {
+                        "x": 199.2,
+                        "y": 101.6
+                    },
+                    "uuid": "32c1ac24-cfce-48eb-881b-b8c997c47fa1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D78",
+                    "pos": {
+                        "x": 128.8,
+                        "y": 106.4
+                    },
+                    "uuid": "32c82659-bcec-4a1a-b749-5717a83bd66b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D439",
+                    "pos": {
+                        "x": 208.8,
+                        "y": 103.2
+                    },
+                    "uuid": "3320df82-2217-4bb3-b501-183fd07a237e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D291",
+                    "pos": {
+                        "x": 128.8,
+                        "y": 108.0
+                    },
+                    "uuid": "333b364d-af51-4c4f-8996-787458d38d1f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D372",
+                    "pos": {
+                        "x": 213.6,
+                        "y": 106.4
+                    },
+                    "uuid": "3364f23f-cd08-4a15-9a79-40aef6bd5042"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D190",
+                    "pos": {
+                        "x": 136.8,
+                        "y": 111.2
+                    },
+                    "uuid": "33fc61cd-c1e5-496c-b61b-25687405b1a1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D288",
+                    "pos": {
+                        "x": 114.4,
+                        "y": 108.0
+                    },
+                    "uuid": "340571ae-cbb8-4e71-ad08-c47c50b175e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D309",
+                    "pos": {
+                        "x": 152.8,
+                        "y": 108.0
+                    },
+                    "uuid": "34f0fc21-9a0b-4264-b7b3-39c9d15cd2fb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D316",
+                    "pos": {
+                        "x": 103.2,
+                        "y": 108.0
+                    },
+                    "uuid": "35464121-551a-44f4-918c-997d06ab7b84"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D278",
+                    "pos": {
+                        "x": 128.8,
+                        "y": 109.6
+                    },
+                    "uuid": "35954d24-8644-41f4-8952-c27b7b3f2c30"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D444",
+                    "pos": {
+                        "x": 226.4,
+                        "y": 103.2
+                    },
+                    "uuid": "36191107-4c85-4ce0-8c93-b033146bdae3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D455",
+                    "pos": {
+                        "x": 199.2,
+                        "y": 100.0
+                    },
+                    "uuid": "361a2958-6350-43d3-9784-8d8d54aeb4ba"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D613",
+                    "pos": {
+                        "x": 223.2,
+                        "y": 108.0
+                    },
+                    "uuid": "36539c53-8d39-43d1-8119-2516b367ac88"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D103",
+                    "pos": {
+                        "x": 138.4,
+                        "y": 103.2
+                    },
+                    "uuid": "36608811-d1af-4ef7-b1ae-e5ce45e0f3cc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D573",
+                    "pos": {
+                        "x": 167.2,
+                        "y": 109.6
+                    },
+                    "uuid": "36dfcc4f-bd04-4916-92a8-693db2ee07aa"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D140",
+                    "pos": {
+                        "x": 152.8,
+                        "y": 100.0
+                    },
+                    "uuid": "36f285eb-3819-49c2-a523-443e21b679fc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D361",
+                    "pos": {
+                        "x": 212.0,
+                        "y": 104.8
+                    },
+                    "uuid": "36f4eef6-17f5-4efa-9360-3a8dc25546a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D161",
+                    "pos": {
+                        "x": 114.4,
+                        "y": 100.0
+                    },
+                    "uuid": "370a1aec-a5c8-4a14-8907-11769d723966"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D127",
+                    "pos": {
+                        "x": 132.0,
+                        "y": 100.0
+                    },
+                    "uuid": "388ab50d-2f65-4542-b092-69fe969d8856"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D522",
+                    "pos": {
+                        "x": 196.0,
+                        "y": 111.2
+                    },
+                    "uuid": "3899136c-296c-43ce-9c22-f865d990ab3c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D567",
+                    "pos": {
+                        "x": 196.0,
+                        "y": 109.6
+                    },
+                    "uuid": "38b9687b-e226-4d88-b48e-0275f83584ad"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D200",
+                    "pos": {
+                        "x": 101.6,
+                        "y": 111.2
+                    },
+                    "uuid": "38c8ec64-0115-4882-9b30-0394d93ff824"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D6",
+                    "pos": {
+                        "x": 146.4,
+                        "y": 104.8
+                    },
+                    "uuid": "38dcdd30-fa1b-489a-ad3d-a071c02222cf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D108",
+                    "pos": {
+                        "x": 156.0,
+                        "y": 103.2
+                    },
+                    "uuid": "39076f42-726b-49fe-861a-cdc0cf8ea90e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D401",
+                    "pos": {
+                        "x": 178.4,
+                        "y": 106.4
+                    },
+                    "uuid": "39d53f26-8ff7-4cc2-8cad-dff73efed0e4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D29",
+                    "pos": {
+                        "x": 152.8,
+                        "y": 104.8
+                    },
+                    "uuid": "3a0e3512-15bd-48a7-ada9-a0a348b162cf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D111",
+                    "pos": {
+                        "x": 141.6,
+                        "y": 103.2
+                    },
+                    "uuid": "3a2a0841-3e30-4b19-835f-ea5fdc9c1392"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D192",
+                    "pos": {
+                        "x": 104.8,
+                        "y": 111.2
+                    },
+                    "uuid": "3b7cb17b-671a-44ce-9f04-34e6b13af8dc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D365",
+                    "pos": {
+                        "x": 164.0,
+                        "y": 106.4
+                    },
+                    "uuid": "3b931a6f-fa75-4285-b893-4c17fdd039a5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D589",
+                    "pos": {
+                        "x": 173.6,
+                        "y": 109.6
+                    },
+                    "uuid": "3ba407ef-abfc-4b78-9ac9-1fc93dd7f54d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D529",
+                    "pos": {
+                        "x": 224.8,
+                        "y": 101.6
+                    },
+                    "uuid": "3d626d46-7154-4213-80f9-bcd1c7e6d002"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D609",
+                    "pos": {
+                        "x": 224.8,
+                        "y": 108.0
+                    },
+                    "uuid": "3d830c5b-d85a-47bb-923e-03028bae991e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D121",
+                    "pos": {
+                        "x": 114.4,
+                        "y": 103.2
+                    },
+                    "uuid": "3d86ae41-2b82-46d6-a8ce-247c5d59a52a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D588",
+                    "pos": {
+                        "x": 220.0,
+                        "y": 109.6
+                    },
+                    "uuid": "3ef3670e-3096-4317-9ddf-ff7b19370ae6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D440",
+                    "pos": {
+                        "x": 224.8,
+                        "y": 103.2
+                    },
+                    "uuid": "3f1bb471-5c1d-4ffa-bb73-ad54bcbab5dc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D57",
+                    "pos": {
+                        "x": 104.8,
+                        "y": 106.4
+                    },
+                    "uuid": "3fcff1c4-08ba-4b6f-85c7-56cfdce65724"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D160",
+                    "pos": {
+                        "x": 160.8,
+                        "y": 100.0
+                    },
+                    "uuid": "3fe5b050-9eb8-40bf-bb2a-33418e520ae2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D260",
+                    "pos": {
+                        "x": 152.8,
+                        "y": 109.6
+                    },
+                    "uuid": "407c142a-e0d1-49e5-878d-ed9a65d204e4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D104",
+                    "pos": {
+                        "x": 154.4,
+                        "y": 103.2
+                    },
+                    "uuid": "418ce325-7cf7-44b0-bf03-ea5d5c45c740"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D323",
+                    "pos": {
+                        "x": 116.0,
+                        "y": 108.0
+                    },
+                    "uuid": "41c6e6f6-aea1-41f3-83b3-5fef4a303928"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D274",
+                    "pos": {
+                        "x": 127.2,
+                        "y": 109.6
+                    },
+                    "uuid": "41df4584-301c-4f01-a47b-bafb6fa84f7e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D152",
+                    "pos": {
+                        "x": 157.6,
+                        "y": 100.0
+                    },
+                    "uuid": "42f5c9bf-5f5a-40f5-a200-92ca1915c1ae"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D97",
+                    "pos": {
+                        "x": 104.8,
+                        "y": 103.2
+                    },
+                    "uuid": "4367980e-ef6b-469e-bd24-fb02bc0874e0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D347",
+                    "pos": {
+                        "x": 186.4,
+                        "y": 104.8
+                    },
+                    "uuid": "43ef379c-ffcb-44d5-81eb-7ac77e22387b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D242",
+                    "pos": {
+                        "x": 132.0,
+                        "y": 101.6
+                    },
+                    "uuid": "4445ef48-8304-4c2c-9e47-e3f7832b51fc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D34",
+                    "pos": {
+                        "x": 135.2,
+                        "y": 104.8
+                    },
+                    "uuid": "44626956-a716-452c-a22c-a5bf13c8c636"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D533",
+                    "pos": {
+                        "x": 223.2,
+                        "y": 101.6
+                    },
+                    "uuid": "44c8f450-1f99-4b5b-aeb4-49e7c1d81a21"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D308",
+                    "pos": {
+                        "x": 106.4,
+                        "y": 108.0
+                    },
+                    "uuid": "4569e703-3263-494f-bd97-1be21547b9bf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D590",
+                    "pos": {
+                        "x": 189.6,
+                        "y": 109.6
+                    },
+                    "uuid": "45b582bb-48b5-46a9-8a61-cabdab91d1d0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D352",
+                    "pos": {
+                        "x": 168.8,
+                        "y": 104.8
+                    },
+                    "uuid": "46064061-6857-443c-8cc0-209b569efdb4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D142",
+                    "pos": {
+                        "x": 122.4,
+                        "y": 100.0
+                    },
+                    "uuid": "47355152-6c1e-4f8c-94c9-d91c9eee4995"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D447",
+                    "pos": {
+                        "x": 196.0,
+                        "y": 100.0
+                    },
+                    "uuid": "474fc2c1-a348-462d-8426-a17b2d577fec"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D540",
+                    "pos": {
+                        "x": 173.6,
+                        "y": 101.6
+                    },
+                    "uuid": "485dc1ea-8e3b-49ff-94d4-09576cfc8a51"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D318",
+                    "pos": {
+                        "x": 133.6,
+                        "y": 108.0
+                    },
+                    "uuid": "48b37a68-e02f-4df6-93f3-1e13ab7c523e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D491",
+                    "pos": {
+                        "x": 192.8,
+                        "y": 111.2
+                    },
+                    "uuid": "48f14fb0-42c1-4a5f-a72a-99c3b326798d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D102",
+                    "pos": {
+                        "x": 122.4,
+                        "y": 103.2
+                    },
+                    "uuid": "498b0184-cd7e-4dea-923f-dcb5322de756"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D84",
+                    "pos": {
+                        "x": 162.4,
+                        "y": 106.4
+                    },
+                    "uuid": "49bb2392-6637-4163-81e1-4baf5a77711c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D129",
+                    "pos": {
+                        "x": 101.6,
+                        "y": 100.0
+                    },
+                    "uuid": "49d08077-1a8c-4a93-adcc-56a0e1d9e55b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D201",
+                    "pos": {
+                        "x": 148.0,
+                        "y": 111.2
+                    },
+                    "uuid": "4af2846b-bc5d-4263-a2f5-6a74ef14c3fa"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D543",
+                    "pos": {
+                        "x": 188.0,
+                        "y": 101.6
+                    },
+                    "uuid": "4af640de-62b3-4c05-a4fc-76b090fcfb29"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D211",
+                    "pos": {
+                        "x": 128.8,
+                        "y": 101.6
+                    },
+                    "uuid": "4c24e55a-e423-43cd-b521-21b74356be5d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D69",
+                    "pos": {
+                        "x": 109.6,
+                        "y": 106.4
+                    },
+                    "uuid": "4c6b8666-3642-4f3c-aa38-29f703f44138"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D498",
+                    "pos": {
+                        "x": 205.6,
+                        "y": 111.2
+                    },
+                    "uuid": "4d329a57-bb64-4310-82f5-2a6c043813d0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D20",
+                    "pos": {
+                        "x": 109.6,
+                        "y": 104.8
+                    },
+                    "uuid": "4d6a3f7d-3a57-414a-a597-e229c25c2cb1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D334",
+                    "pos": {
+                        "x": 207.2,
+                        "y": 104.8
+                    },
+                    "uuid": "4dc8ae90-93f2-447b-9c2b-8f40e46d8595"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D46",
+                    "pos": {
+                        "x": 116.0,
+                        "y": 106.4
+                    },
+                    "uuid": "4e09d9b6-879a-41f1-a2a5-11093b70a0d3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D113",
+                    "pos": {
+                        "x": 111.2,
+                        "y": 103.2
+                    },
+                    "uuid": "4e09e450-7fc1-45ef-9b04-e304d6cb2f70"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D143",
+                    "pos": {
+                        "x": 138.4,
+                        "y": 100.0
+                    },
+                    "uuid": "4e7f721d-a5a9-4879-9984-064537c47370"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D293",
+                    "pos": {
+                        "x": 159.2,
+                        "y": 108.0
+                    },
+                    "uuid": "4ec67d0a-4277-4629-951d-434baa4755ce"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D286",
+                    "pos": {
+                        "x": 146.4,
+                        "y": 108.0
+                    },
+                    "uuid": "4f7240c9-e177-4feb-ad20-3a8cb26f0e39"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D471",
+                    "pos": {
+                        "x": 205.6,
+                        "y": 100.0
+                    },
+                    "uuid": "4fca4824-1e85-4bb2-8d94-a2dd9adb86ed"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D86",
+                    "pos": {
+                        "x": 116.0,
+                        "y": 103.2
+                    },
+                    "uuid": "4fe9475f-0f44-43bd-9bbb-5d499c0e2e8b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D412",
+                    "pos": {
+                        "x": 213.6,
+                        "y": 103.2
+                    },
+                    "uuid": "504abd02-8a6a-427a-9369-19660da8250e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D358",
+                    "pos": {
+                        "x": 197.6,
+                        "y": 104.8
+                    },
+                    "uuid": "52044ce4-fa9f-4ffb-9e55-bb8cd6e52712"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D468",
+                    "pos": {
+                        "x": 220.0,
+                        "y": 100.0
+                    },
+                    "uuid": "53aaad47-bdfc-4cfc-afe8-d6b5bd6b208c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D644",
+                    "pos": {
+                        "x": 164.0,
+                        "y": 108.0
+                    },
+                    "uuid": "53eb606d-82f4-4629-9825-e1d7a6d24bd0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D457",
+                    "pos": {
+                        "x": 168.8,
+                        "y": 100.0
+                    },
+                    "uuid": "54fb9b72-1ee4-4fa0-af4f-4dd62f4a893e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D96",
+                    "pos": {
+                        "x": 151.2,
+                        "y": 103.2
+                    },
+                    "uuid": "55609a51-8afb-4ab2-8d1f-ba0a05c49bb5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D154",
+                    "pos": {
+                        "x": 127.2,
+                        "y": 100.0
+                    },
+                    "uuid": "556bb5ff-cb9f-4b44-8ff7-0a1f1d5d17ba"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D460",
+                    "pos": {
+                        "x": 216.8,
+                        "y": 100.0
+                    },
+                    "uuid": "55b4fda8-362b-46c9-a429-4a34d69b343d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D616",
+                    "pos": {
+                        "x": 175.2,
+                        "y": 108.0
+                    },
+                    "uuid": "5688a4ef-df7d-45d9-980b-f1dfde38bc23"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D16",
+                    "pos": {
+                        "x": 111.2,
+                        "y": 104.8
+                    },
+                    "uuid": "57aa2715-13e4-457a-9d27-93495d4f5adc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'indicator'",
+            "items": [
+                {
+                    "description": "Footprint D606",
+                    "pos": {
+                        "x": 210.4,
+                        "y": 108.0
+                    },
+                    "uuid": "57d88b12-d7ff-4ee9-b66a-a97bed7e48e9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        }
+    ]
+}

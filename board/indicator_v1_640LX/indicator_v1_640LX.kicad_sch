@@ -1,0 +1,1052 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "5138fe7d-a0e7-48bf-900f-dd355114527d")
+	(paper "A3")
+	(lib_symbols)
+	(no_connect
+		(at 304.8 86.36)
+		(uuid "5e5116d1-140b-4f4d-bdfb-9757dc06eff5")
+	)
+	(no_connect
+		(at 304.8 45.72)
+		(uuid "dd3d92a1-d771-405f-b997-b17ccddf12c3")
+	)
+	(wire
+		(pts
+			(xy 261.62 58.42) (xy 266.7 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0279d945-b310-4d5b-a8ff-5310a04aeef3")
+	)
+	(wire
+		(pts
+			(xy 172.72 48.26) (xy 177.8 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08a9c4f3-26c5-4b5c-937d-5b77309b344a")
+	)
+	(wire
+		(pts
+			(xy 81.28 55.88) (xy 86.36 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b669d1e-5fc1-4c2c-82c6-1728c33855a4")
+	)
+	(wire
+		(pts
+			(xy 172.72 55.88) (xy 177.8 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14ab35f0-83b8-4bf1-9b6b-488f9f33158b")
+	)
+	(wire
+		(pts
+			(xy 261.62 43.18) (xy 266.7 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a217eea-45fc-48f2-bf34-5db3aae795dc")
+	)
+	(wire
+		(pts
+			(xy 81.28 48.26) (xy 86.36 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d53252b-61e7-4f56-8fee-9c32557c50b3")
+	)
+	(wire
+		(pts
+			(xy 304.8 83.82) (xy 299.72 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47a81936-8b6f-4031-a150-05c5b00a1346")
+	)
+	(wire
+		(pts
+			(xy 172.72 50.8) (xy 177.8 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52e339bc-a91b-46cb-9630-f9cc0e073730")
+	)
+	(wire
+		(pts
+			(xy 172.72 66.04) (xy 177.8 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59bcc0ea-ec7f-4d44-b2e3-c1c414fba618")
+	)
+	(wire
+		(pts
+			(xy 172.72 63.5) (xy 177.8 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f99c937-d993-43da-bcae-5b9dde8775a9")
+	)
+	(wire
+		(pts
+			(xy 172.72 45.72) (xy 177.8 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d7af550-74ef-4de5-8896-b2344f6e3c90")
+	)
+	(wire
+		(pts
+			(xy 172.72 53.34) (xy 177.8 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85ec870b-f9c7-4022-9859-470ec3f663ca")
+	)
+	(wire
+		(pts
+			(xy 261.62 55.88) (xy 266.7 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86b5c20e-b302-4d98-934d-346c33d948ce")
+	)
+	(wire
+		(pts
+			(xy 172.72 43.18) (xy 177.8 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a15ec8ca-98ac-46e0-b28c-a794f83fae8b")
+	)
+	(wire
+		(pts
+			(xy 261.62 48.26) (xy 266.7 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae30b7a1-5625-4c9a-b0b9-198a47f5e591")
+	)
+	(wire
+		(pts
+			(xy 172.72 68.58) (xy 177.8 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b18fb1dd-23b6-4596-8a6c-a330aa12b628")
+	)
+	(wire
+		(pts
+			(xy 172.72 58.42) (xy 177.8 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb1a56d1-e239-4095-9368-df0ee270cb2a")
+	)
+	(wire
+		(pts
+			(xy 81.28 50.8) (xy 86.36 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c249da24-2e1b-4833-9e50-41752f231ae8")
+	)
+	(wire
+		(pts
+			(xy 261.62 50.8) (xy 266.7 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c983b797-fdbb-431d-b59b-cc6f4a941ee2")
+	)
+	(wire
+		(pts
+			(xy 81.28 45.72) (xy 86.36 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce5a08df-56bb-4711-a98e-2ecbee300536")
+	)
+	(wire
+		(pts
+			(xy 261.62 53.34) (xy 266.7 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6c35fd3-94c5-41c6-a8e4-c6e0e48c827e")
+	)
+	(wire
+		(pts
+			(xy 304.8 43.18) (xy 299.72 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8fb37da-6ee2-4301-a46f-11af4b90100f")
+	)
+	(wire
+		(pts
+			(xy 81.28 43.18) (xy 86.36 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1663d40-721f-4710-9184-b05ac7cde02a")
+	)
+	(wire
+		(pts
+			(xy 172.72 60.96) (xy 177.8 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f46ac689-0264-414a-9faf-96bdd3edf9c4")
+	)
+	(wire
+		(pts
+			(xy 81.28 53.34) (xy 86.36 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7c7c991-a296-4180-af40-a5c366fd94a0")
+	)
+	(wire
+		(pts
+			(xy 261.62 45.72) (xy 266.7 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc33157f-14f4-468e-8d16-020d980e4591")
+	)
+	(label "LED_PWR_EN"
+		(at 86.36 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "040b0e49-bcf6-486a-9952-7a61441998a7")
+	)
+	(label "EXT2_DATA"
+		(at 177.8 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "09309ed4-20cf-450c-a2de-3adde8241105")
+	)
+	(label "VBUS_SENSE"
+		(at 177.8 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "094e6bd0-b34e-42ee-963d-22d4a036c189")
+	)
+	(label "LED_R_DIN"
+		(at 299.72 83.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1067ab15-3e2b-4016-a759-ba40300da119")
+	)
+	(label "USB_DP"
+		(at 177.8 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "14626aee-5ab8-4cbc-bd92-d79fc5379014")
+	)
+	(label "EXT1_DATA"
+		(at 266.7 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "15ac3d2b-b85c-49eb-bafa-3cbf5993f87d")
+	)
+	(label "LED_DATA_L"
+		(at 177.8 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1cafa689-50eb-4a0c-8d08-f854cf71280c")
+	)
+	(label "LED_L_DIN"
+		(at 299.72 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1e3b4d15-361d-4b6a-998b-90eb4f4849fe")
+	)
+	(label "USB_DP"
+		(at 86.36 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3322f637-69fd-4eae-8c23-92aaa6e20b32")
+	)
+	(label "LED_PWR_EN"
+		(at 177.8 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "38228e71-e89f-43b7-8658-a4218596b4b5")
+	)
+	(label "EXT2_DATA"
+		(at 266.7 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "398ccbe9-260c-49c7-84ea-ea20556984cf")
+	)
+	(label "EXT1_DATA"
+		(at 177.8 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "551d3e4a-72d7-4275-8beb-fbb431c42025")
+	)
+	(label "CC2"
+		(at 177.8 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5c624598-d515-4bed-9b31-0ab3288c80d5")
+	)
+	(label "LED_L_DIN"
+		(at 266.7 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "75854b4c-f2f2-48a4-8894-05054d9d2a2d")
+	)
+	(label "USB_DM"
+		(at 177.8 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7e334b0e-cb24-466f-9a98-307a48408954")
+	)
+	(label "VBUS_SENSE"
+		(at 86.36 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "89ce5d80-1aee-4c71-9ab9-ec031ced179d")
+	)
+	(label "CC1"
+		(at 86.36 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "90e68635-f0a7-48e4-87f1-aa10759fa715")
+	)
+	(label "LED_R_DIN"
+		(at 266.7 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b014cb62-511b-42c5-8110-fdeddc74d1b6")
+	)
+	(label "LED_DATA_R"
+		(at 266.7 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b2fbd386-861a-4664-8e00-311fd13267bc")
+	)
+	(label "CC1"
+		(at 177.8 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c1547597-fb72-4c60-8837-5e9e7fa7a363")
+	)
+	(label "LED_DATA_L"
+		(at 266.7 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c949b258-a2f4-4e2a-87b3-23a4c5e9464f")
+	)
+	(label "CC2"
+		(at 86.36 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cd02b030-63ac-4b72-8d26-ef06a566ecca")
+	)
+	(label "USB_DM"
+		(at 86.36 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d12c6073-ef15-46cf-a673-8ece0f0c4e61")
+	)
+	(label "LED_DATA_R"
+		(at 177.8 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d55d38db-1fd5-476a-b24b-77dd516940ac")
+	)
+	(label "LED_OE_N"
+		(at 266.7 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "daa8e470-3975-4b95-8565-72eb0126c82c")
+	)
+	(label "LED_OE_N"
+		(at 177.8 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e453b0be-fc3a-4575-8258-2fa6efd3f072")
+	)
+	(sheet
+		(at 30.48 40.64)
+		(size 50.8 60.96)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "60a668cc-0ae4-4065-b734-e5a231c65b8b")
+		(property "Sheetname" "Power_USB"
+			(at 30.48 40.005 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_usb.kicad_sch"
+			(at 30.48 101.275 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "CC1" output
+			(at 81.28 43.18 0)
+			(uuid "184b59a7-0e26-4420-aa14-35d4c59163d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CC2" output
+			(at 81.28 45.72 0)
+			(uuid "6e56cb65-2470-4073-bf01-c496306b6f08")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_DP" bidirectional
+			(at 81.28 48.26 0)
+			(uuid "37506bfe-cc87-4b16-8f71-e71df57a2577")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_DM" bidirectional
+			(at 81.28 50.8 0)
+			(uuid "0d2e3267-33bb-4235-a1e8-5deaf0490c49")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED_PWR_EN" input
+			(at 81.28 53.34 0)
+			(uuid "661f4269-8fe7-4851-8260-960a859d90fd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VBUS_SENSE" output
+			(at 81.28 55.88 0)
+			(uuid "04a64d05-499b-4009-b585-b1ee5f6d7427")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "indicator_v1_640LX"
+				(path "/5138fe7d-a0e7-48bf-900f-dd355114527d"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 304.8 81.28)
+		(size 40.64 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "66d2e05a-e623-4557-8e53-fac2f53bb156")
+		(property "Sheetname" "Matrix_R"
+			(at 304.8 80.645 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "matrix_block.kicad_sch"
+			(at 304.8 107.315 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DIN" input
+			(at 304.8 83.82 180)
+			(uuid "08eb80b6-eac0-493a-97d1-caaa6b91a328")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DOUT" output
+			(at 304.8 86.36 180)
+			(uuid "f089fb0f-28fd-4997-a648-a0d33e110444")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "indicator_v1_640LX"
+				(path "/5138fe7d-a0e7-48bf-900f-dd355114527d"
+					(page "14")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 304.8 40.64)
+		(size 40.64 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6ceeb704-347e-4cb4-8b05-3495e026bbaf")
+		(property "Sheetname" "Matrix_L"
+			(at 304.8 40.005 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "matrix_block.kicad_sch"
+			(at 304.8 66.275 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DIN" input
+			(at 304.8 43.18 180)
+			(uuid "69b622a9-45f2-41d0-a73c-1e4540899641")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DOUT" output
+			(at 304.8 45.72 180)
+			(uuid "1da7448c-e728-42a8-985f-d7952606aab1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "indicator_v1_640LX"
+				(path "/5138fe7d-a0e7-48bf-900f-dd355114527d"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 121.92 40.64)
+		(size 50.8 60.96)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b49858d6-a441-46b9-9d3d-cb7804c032ef")
+		(property "Sheetname" "MCU"
+			(at 121.92 40.005 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 121.92 101.275 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LED_DATA_L" output
+			(at 172.72 43.18 0)
+			(uuid "740e0f34-807c-44b9-8308-8f1d08a0edfb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED_DATA_R" output
+			(at 172.72 45.72 0)
+			(uuid "dda1fcb4-f305-4b16-95bd-34ff6952a929")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "EXT1_DATA" output
+			(at 172.72 48.26 0)
+			(uuid "8113de68-90fa-4aa1-ba9c-df4fb8e946a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "EXT2_DATA" output
+			(at 172.72 50.8 0)
+			(uuid "456b8958-ffbe-4aaa-a74a-c0f03c94bf1a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED_OE_N" output
+			(at 172.72 53.34 0)
+			(uuid "65507384-cd5c-4bc1-9576-56112a279e79")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED_PWR_EN" output
+			(at 172.72 55.88 0)
+			(uuid "bec18191-1c34-4fbd-a28a-2301480a5f02")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CC1" input
+			(at 172.72 58.42 0)
+			(uuid "a6b67bbb-43be-478d-9d2e-15a6a7536946")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CC2" input
+			(at 172.72 60.96 0)
+			(uuid "90fd16a3-0b9b-4735-a230-3177933bf993")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VBUS_SENSE" input
+			(at 172.72 63.5 0)
+			(uuid "c86905d6-9e4f-49bf-9d56-7c1d08e135df")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_DM" bidirectional
+			(at 172.72 66.04 0)
+			(uuid "e9ba5838-438b-4b97-82e3-cbd5b4a9f2cc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_DP" bidirectional
+			(at 172.72 68.58 0)
+			(uuid "c578dec8-e8af-4b96-8b11-d7c09f724a2f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "indicator_v1_640LX"
+				(path "/5138fe7d-a0e7-48bf-900f-dd355114527d"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 210.82 40.64)
+		(size 50.8 60.96)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ef8f4472-21b1-4a1c-b7b2-a5de5eee82b2")
+		(property "Sheetname" "LED_Driver"
+			(at 210.82 40.005 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "led_driver.kicad_sch"
+			(at 210.82 101.275 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LED_OE_N" input
+			(at 261.62 43.18 0)
+			(uuid "a2689f42-1bbe-4baa-8cf9-4027446ebe1c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED_DATA_L" input
+			(at 261.62 45.72 0)
+			(uuid "596bc421-faf3-4439-8a97-bf87fa8da161")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED_DATA_R" input
+			(at 261.62 48.26 0)
+			(uuid "ea9c09e9-780e-4fb1-99ed-4f2098744102")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "EXT1_DATA" input
+			(at 261.62 50.8 0)
+			(uuid "be1aa0c3-01d1-486a-8e4b-effa969acb5f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "EXT2_DATA" input
+			(at 261.62 53.34 0)
+			(uuid "e1eae9af-abf8-4d5b-99ab-b734c990a908")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED_L_DIN" output
+			(at 261.62 55.88 0)
+			(uuid "655a6884-7d33-4f6a-b8ff-78a96e8746b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED_R_DIN" output
+			(at 261.62 58.42 0)
+			(uuid "9b5760fe-57c7-4dd2-942d-44d744170b1f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "indicator_v1_640LX"
+				(path "/5138fe7d-a0e7-48bf-900f-dd355114527d"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

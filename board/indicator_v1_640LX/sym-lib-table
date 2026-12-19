@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "indicator") (type "KiCad") (uri "${KIPRJMOD}/lib/indicator.kicad_sym") (options "") (descr ""))
+)

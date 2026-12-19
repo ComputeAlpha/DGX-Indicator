@@ -1,0 +1,9 @@
+# KiCad local history (its own git repo) and per-user / lock / cache files
+.history/
+*.kicad_prl
+*.lck
+fp-info-cache
+*-backups/
+_autosave-*
+# python caches from the board tools
+__pycache__/

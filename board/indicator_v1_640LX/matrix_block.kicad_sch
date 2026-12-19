@@ -1,0 +1,812 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "01d9bb33-fa51-40b7-a456-ccf037fc61a8")
+	(paper "A4")
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 91.44 45.72) (xy 96.52 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0decc413-0c14-4464-aab7-61004bb3410e")
+	)
+	(wire
+		(pts
+			(xy 91.44 68.58) (xy 96.52 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cd9b445-20d1-4e7b-a187-a789fa9fac9a")
+	)
+	(wire
+		(pts
+			(xy 91.44 91.44) (xy 96.52 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "200ff257-0642-4e81-ac34-d967e7a0e0b2")
+	)
+	(wire
+		(pts
+			(xy 91.44 137.16) (xy 96.52 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "210e8703-9db1-4af8-acc3-2ca78cc948ce")
+	)
+	(wire
+		(pts
+			(xy 91.44 182.88) (xy 106.68 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2288074e-d788-445e-b0ac-182c3a187563")
+	)
+	(wire
+		(pts
+			(xy 91.44 22.86) (xy 96.52 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cc50c27-8970-4dd2-a1f1-3357d206b753")
+	)
+	(wire
+		(pts
+			(xy 96.52 91.44) (xy 96.52 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d5be2e7-f088-4c88-ad2e-313e15c10353")
+	)
+	(wire
+		(pts
+			(xy 91.44 160.02) (xy 96.52 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57722f77-50ef-41cd-9bf4-f1b4a7bfea89")
+	)
+	(wire
+		(pts
+			(xy 96.52 134.62) (xy 91.44 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a32c803-e151-4089-b66b-6147c20e273d")
+	)
+	(wire
+		(pts
+			(xy 96.52 111.76) (xy 91.44 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c49dfa7-8f88-453e-95a4-e7dcfecb6971")
+	)
+	(wire
+		(pts
+			(xy 96.52 157.48) (xy 91.44 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e6e5481-145c-4ee4-9201-b2593dd221a7")
+	)
+	(wire
+		(pts
+			(xy 96.52 137.16) (xy 96.52 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77e39e1a-d0ff-4f15-96eb-3c2d0caf55db")
+	)
+	(wire
+		(pts
+			(xy 96.52 45.72) (xy 96.52 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79dc8a27-7fa6-4443-be05-3deb16bf95e5")
+	)
+	(wire
+		(pts
+			(xy 96.52 68.58) (xy 96.52 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a13bad6-de54-4842-8ee5-f32ace50dc2b")
+	)
+	(wire
+		(pts
+			(xy 96.52 43.18) (xy 91.44 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d44501a-f0e3-4a37-9b5d-ed89e599fd57")
+	)
+	(wire
+		(pts
+			(xy 96.52 180.34) (xy 91.44 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e09bd0f-db9c-460d-982e-d66026257506")
+	)
+	(wire
+		(pts
+			(xy 96.52 114.3) (xy 96.52 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b53a7efc-8bb6-462b-bbf8-174f99fe0339")
+	)
+	(wire
+		(pts
+			(xy 96.52 160.02) (xy 96.52 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b731d09d-cd09-4869-9360-638df6f5262e")
+	)
+	(wire
+		(pts
+			(xy 96.52 88.9) (xy 91.44 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb134bf2-39a2-4341-af51-16c34deb22ae")
+	)
+	(wire
+		(pts
+			(xy 96.52 22.86) (xy 96.52 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd918bfe-3b1d-4a7c-9a98-306b00b3c8f9")
+	)
+	(wire
+		(pts
+			(xy 96.52 66.04) (xy 91.44 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee15a8ea-005d-4a97-b79e-9ee9e815749d")
+	)
+	(wire
+		(pts
+			(xy 91.44 114.3) (xy 96.52 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f644a322-6c0e-4772-a618-d897acc590a6")
+	)
+	(wire
+		(pts
+			(xy 91.44 20.32) (xy 106.68 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f69ca0df-6195-43db-abe4-72a96e3e61a2")
+	)
+	(hierarchical_label "DIN"
+		(shape input)
+		(at 106.68 20.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7470cfc5-bdc8-426e-9330-2ec4d643c750")
+	)
+	(hierarchical_label "DOUT"
+		(shape output)
+		(at 106.68 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8da3a046-9057-4575-b710-63d7a6f63cb4")
+	)
+	(sheet
+		(at 60.96 86.36)
+		(size 30.48 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0434f9e3-251e-4956-b35b-12957bb12437")
+		(property "Sheetname" "Row4"
+			(at 60.96 82.665 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "led_row40.kicad_sch"
+			(at 60.96 98.935 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DIN" input
+			(at 91.44 88.9 0)
+			(uuid "a5f355ca-3cd8-449d-9071-2d6be515e8f1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DOUT" output
+			(at 91.44 91.44 0)
+			(uuid "a9cc3258-ba16-4ec4-8785-793528ee181b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "indicator_v1_640LX"
+				(path "/5138fe7d-a0e7-48bf-900f-dd355114527d/6ceeb704-347e-4cb4-8b05-3495e026bbaf"
+					(page "9")
+				)
+				(path "/5138fe7d-a0e7-48bf-900f-dd355114527d/66d2e05a-e623-4557-8e53-fac2f53bb156"
+					(page "18")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 60.96 109.22)
+		(size 30.48 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "27913d91-0e01-44a7-9eb2-19fdb0b95818")
+		(property "Sheetname" "Row5"
+			(at 60.96 104.665 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "led_row40.kicad_sch"
+			(at 60.96 120.935 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DIN" input
+			(at 91.44 111.76 0)
+			(uuid "baf3d4aa-752d-45e6-9656-7512671f291a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DOUT" output
+			(at 91.44 114.3 0)
+			(uuid "ff269b12-3725-43ea-bb6a-74de46e65de3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "indicator_v1_640LX"
+				(path "/5138fe7d-a0e7-48bf-900f-dd355114527d/6ceeb704-347e-4cb4-8b05-3495e026bbaf"
+					(page "10")
+				)
+				(path "/5138fe7d-a0e7-48bf-900f-dd355114527d/66d2e05a-e623-4557-8e53-fac2f53bb156"
+					(page "19")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 60.96 63.5)
+		(size 30.48 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3461fdc3-7225-468f-8d11-5ff09b8353f5")
+		(property "Sheetname" "Row3"
+			(at 60.96 60.665 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "led_row40.kicad_sch"
+			(at 60.96 76.935 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DIN" input
+			(at 91.44 66.04 0)
+			(uuid "6ac0dcf0-0025-4ebc-8c33-2b76be30bbc6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DOUT" output
+			(at 91.44 68.58 0)
+			(uuid "56f695e8-88c1-4139-aafb-80e62fd761e2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "indicator_v1_640LX"
+				(path "/5138fe7d-a0e7-48bf-900f-dd355114527d/6ceeb704-347e-4cb4-8b05-3495e026bbaf"
+					(page "8")
+				)
+				(path "/5138fe7d-a0e7-48bf-900f-dd355114527d/66d2e05a-e623-4557-8e53-fac2f53bb156"
+					(page "17")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 60.96 17.78)
+		(size 30.48 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "69177c63-cd24-434d-9049-ba08d204a220")
+		(property "Sheetname" "Row1"
+			(at 60.96 16.665 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "led_row40.kicad_sch"
+			(at 60.96 32.935 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DIN" input
+			(at 91.44 20.32 0)
+			(uuid "a279f4f7-51e1-4637-acc6-590e28bc002f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DOUT" output
+			(at 91.44 22.86 0)
+			(uuid "d32a20bd-f3ff-409b-8775-392ea9f52f94")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "indicator_v1_640LX"
+				(path "/5138fe7d-a0e7-48bf-900f-dd355114527d/6ceeb704-347e-4cb4-8b05-3495e026bbaf"
+					(page "6")
+				)
+				(path "/5138fe7d-a0e7-48bf-900f-dd355114527d/66d2e05a-e623-4557-8e53-fac2f53bb156"
+					(page "15")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 60.96 177.8)
+		(size 30.48 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "801c1e8f-8eb6-409d-8b6d-1ec168ed051b")
+		(property "Sheetname" "Row8"
+			(at 60.96 170.665 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "led_row40.kicad_sch"
+			(at 60.96 186.935 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DIN" input
+			(at 91.44 180.34 0)
+			(uuid "2b94164e-93a0-4ee0-bd43-4cf4a40733b1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DOUT" output
+			(at 91.44 182.88 0)
+			(uuid "416b96d6-9712-48b9-8059-326ccdf31120")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "indicator_v1_640LX"
+				(path "/5138fe7d-a0e7-48bf-900f-dd355114527d/6ceeb704-347e-4cb4-8b05-3495e026bbaf"
+					(page "13")
+				)
+				(path "/5138fe7d-a0e7-48bf-900f-dd355114527d/66d2e05a-e623-4557-8e53-fac2f53bb156"
+					(page "22")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 60.96 40.64)
+		(size 30.48 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ad977994-ecdc-4438-ae1f-9bfaba2038d7")
+		(property "Sheetname" "Row2"
+			(at 60.96 38.665 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "led_row40.kicad_sch"
+			(at 60.96 54.935 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DIN" input
+			(at 91.44 43.18 0)
+			(uuid "9ae0d74f-9ee1-4a49-8e20-055f4a4c7742")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DOUT" output
+			(at 91.44 45.72 0)
+			(uuid "bece34f9-93dc-41a3-abb4-06c820253bd6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "indicator_v1_640LX"
+				(path "/5138fe7d-a0e7-48bf-900f-dd355114527d/6ceeb704-347e-4cb4-8b05-3495e026bbaf"
+					(page "7")
+				)
+				(path "/5138fe7d-a0e7-48bf-900f-dd355114527d/66d2e05a-e623-4557-8e53-fac2f53bb156"
+					(page "16")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 60.96 154.94)
+		(size 30.48 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d1a2bd88-e094-4d45-a291-74e9ae94fce9")
+		(property "Sheetname" "Row7"
+			(at 60.96 148.665 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "led_row40.kicad_sch"
+			(at 60.96 164.935 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DIN" input
+			(at 91.44 157.48 0)
+			(uuid "6be8745b-4f4d-4604-b70a-44574adb8e4c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DOUT" output
+			(at 91.44 160.02 0)
+			(uuid "4ea5f91f-af54-4c6f-a0cb-c19f86724d94")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "indicator_v1_640LX"
+				(path "/5138fe7d-a0e7-48bf-900f-dd355114527d/6ceeb704-347e-4cb4-8b05-3495e026bbaf"
+					(page "12")
+				)
+				(path "/5138fe7d-a0e7-48bf-900f-dd355114527d/66d2e05a-e623-4557-8e53-fac2f53bb156"
+					(page "21")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 60.96 132.08)
+		(size 30.48 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e6e5c5c8-c5e1-47eb-8698-2921e4dc8c27")
+		(property "Sheetname" "Row6"
+			(at 60.96 126.665 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "led_row40.kicad_sch"
+			(at 60.96 142.935 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DIN" input
+			(at 91.44 134.62 0)
+			(uuid "9a730dfc-c1a5-4d4e-b721-15ced5a4c0c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DOUT" output
+			(at 91.44 137.16 0)
+			(uuid "34aaec18-8ecc-4d10-81a0-5be7ef0c2c10")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "indicator_v1_640LX"
+				(path "/5138fe7d-a0e7-48bf-900f-dd355114527d/6ceeb704-347e-4cb4-8b05-3495e026bbaf"
+					(page "11")
+				)
+				(path "/5138fe7d-a0e7-48bf-900f-dd355114527d/66d2e05a-e623-4557-8e53-fac2f53bb156"
+					(page "20")
+				)
+			)
+		)
+	)
+)
