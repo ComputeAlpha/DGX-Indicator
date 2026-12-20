@@ -1,0 +1,1307 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-20T14:33:48",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.9",
+    "schematic_parity": [
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 142.045,
+                        "y": 107.4
+                    },
+                    "uuid": "db1b3611-93c9-4e15-8530-deae16966116"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C2",
+                    "pos": {
+                        "x": 105.65,
+                        "y": 111.4
+                    },
+                    "uuid": "a329fc6b-7a49-43f6-ad24-122073185908"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C3",
+                    "pos": {
+                        "x": 131.522764,
+                        "y": 106.996947
+                    },
+                    "uuid": "21d94b90-8ac7-4424-9f19-6a89f5a51fe8"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C4",
+                    "pos": {
+                        "x": 131.37636,
+                        "y": 108.700265
+                    },
+                    "uuid": "1cc91f99-4cff-42ac-a923-c60ce50a407c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C5",
+                    "pos": {
+                        "x": 122.853105,
+                        "y": 103.8682
+                    },
+                    "uuid": "0d59110a-d1c0-4a49-a28c-83d329a1d411"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C6",
+                    "pos": {
+                        "x": 122.900094,
+                        "y": 109.291337
+                    },
+                    "uuid": "9d44551b-b14a-459a-8841-c5004ebff3ee"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C7",
+                    "pos": {
+                        "x": 122.241337,
+                        "y": 112.650094
+                    },
+                    "uuid": "98c84b0c-9e8b-42a2-bbe2-d32a6c8f3b24"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C8",
+                    "pos": {
+                        "x": 112.350091,
+                        "y": 112.572146
+                    },
+                    "uuid": "b4305a1a-b241-4903-bbd2-b1a66377ed21"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C9",
+                    "pos": {
+                        "x": 109.481374,
+                        "y": 108.664404
+                    },
+                    "uuid": "65d81022-9401-431b-a594-2352bfd178de"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C10",
+                    "pos": {
+                        "x": 105.745988,
+                        "y": 104.314495
+                    },
+                    "uuid": "11b88096-9b41-4936-aadd-a8a425bb98d4"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C11",
+                    "pos": {
+                        "x": 105.319021,
+                        "y": 102.657064
+                    },
+                    "uuid": "867b7fb5-4eee-419b-b299-fb5ff49e5710"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C12",
+                    "pos": {
+                        "x": 122.919637,
+                        "y": 106.606649
+                    },
+                    "uuid": "8e21ccf8-400c-4ba5-8924-deb71972a078"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C13",
+                    "pos": {
+                        "x": 125.255832,
+                        "y": 102.111779
+                    },
+                    "uuid": "3e268247-7463-44a1-aa7d-ac1f5afb45f6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C14",
+                    "pos": {
+                        "x": 111.092203,
+                        "y": 104.365524
+                    },
+                    "uuid": "5f4513c1-aaed-497d-918c-cd8525a29a57"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C15",
+                    "pos": {
+                        "x": 108.657894,
+                        "y": 105.337786
+                    },
+                    "uuid": "ecded7a2-a61f-4fb1-b820-347efcc99181"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C16",
+                    "pos": {
+                        "x": 125.320921,
+                        "y": 105.841706
+                    },
+                    "uuid": "be9bbdb8-100f-4f3f-95a4-2d10d952a00f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C17",
+                    "pos": {
+                        "x": 122.887225,
+                        "y": 110.971494
+                    },
+                    "uuid": "b21279ee-8841-4442-8dfc-c307049dae81"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C18",
+                    "pos": {
+                        "x": 109.158017,
+                        "y": 111.10243
+                    },
+                    "uuid": "501e36d5-83d3-4fd4-8683-d5e1d9f6b776"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C19",
+                    "pos": {
+                        "x": 108.565696,
+                        "y": 102.652375
+                    },
+                    "uuid": "19352ba0-2fee-4c83-90a7-312030ddd7f9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C20",
+                    "pos": {
+                        "x": 129.054706,
+                        "y": 112.806147
+                    },
+                    "uuid": "bf7824ef-9c32-4c7f-8ea6-0d0b126efc6f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C21",
+                    "pos": {
+                        "x": 128.080588,
+                        "y": 109.433112
+                    },
+                    "uuid": "b3d71b6a-4561-4d6b-a7fe-c13de51eee4f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'https://www.lcsc.com/datasheet/C2916533.pdf')",
+            "items": [
+                {
+                    "description": "Footprint D1",
+                    "pos": {
+                        "x": 109.015844,
+                        "y": 113.610149
+                    },
+                    "uuid": "22f31077-3ecb-40ca-92da-999194cea2d2"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 138.445,
+                        "y": 102.695
+                    },
+                    "uuid": "97bd407a-fa25-4f4e-8014-ef462ed38b19"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Solder pads for a cut USB-C cable: VBUS, D-, D+, CC1, CC2, GND (no connector, no board holes)')",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 138.445,
+                        "y": 102.695
+                    },
+                    "uuid": "97bd407a-fa25-4f4e-8014-ef462ed38b19"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Inductor')",
+            "items": [
+                {
+                    "description": "Footprint L1",
+                    "pos": {
+                        "x": 111.65,
+                        "y": 102.35
+                    },
+                    "uuid": "c6b5ffc0-97b2-4202-8282-1d8fa693d05e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA')",
+            "items": [
+                {
+                    "description": "Footprint LED1",
+                    "pos": {
+                        "x": 109.0,
+                        "y": 107.5
+                    },
+                    "uuid": "0f50e6f5-3e8f-4c1c-9377-60a44991bbb8"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA')",
+            "items": [
+                {
+                    "description": "Footprint LED2",
+                    "pos": {
+                        "x": 112.0,
+                        "y": 107.5
+                    },
+                    "uuid": "cec53fd7-a175-495a-b119-e49ba71430e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA')",
+            "items": [
+                {
+                    "description": "Footprint LED3",
+                    "pos": {
+                        "x": 115.0,
+                        "y": 107.5
+                    },
+                    "uuid": "0e627671-8641-497e-96ea-3ebea9cc1d41"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA')",
+            "items": [
+                {
+                    "description": "Footprint LED4",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 107.5
+                    },
+                    "uuid": "41f43e6e-18cc-4d02-8f8d-e9b7ce83711d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA')",
+            "items": [
+                {
+                    "description": "Footprint LED5",
+                    "pos": {
+                        "x": 121.0,
+                        "y": 107.5
+                    },
+                    "uuid": "0bfe0e9f-1eb1-45f6-97d3-dc17541ad742"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA')",
+            "items": [
+                {
+                    "description": "Footprint LED6",
+                    "pos": {
+                        "x": 124.0,
+                        "y": 107.5
+                    },
+                    "uuid": "5a355090-2b8a-49ca-b030-22f0c0ee777a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA')",
+            "items": [
+                {
+                    "description": "Footprint LED7",
+                    "pos": {
+                        "x": 127.0,
+                        "y": 107.5
+                    },
+                    "uuid": "079fbad3-b13f-400a-80e5-079bf703eb92"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA')",
+            "items": [
+                {
+                    "description": "Footprint LED8",
+                    "pos": {
+                        "x": 130.0,
+                        "y": 107.5
+                    },
+                    "uuid": "e686e717-76ac-497e-b169-ac3df1764db6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA')",
+            "items": [
+                {
+                    "description": "Footprint LED9",
+                    "pos": {
+                        "x": 133.0,
+                        "y": 107.5
+                    },
+                    "uuid": "b1035178-8c10-4c43-8826-d156b3372887"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA')",
+            "items": [
+                {
+                    "description": "Footprint LED10",
+                    "pos": {
+                        "x": 136.0,
+                        "y": 107.5
+                    },
+                    "uuid": "21b8bfea-add4-4df6-b347-b741d565db2a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA')",
+            "items": [
+                {
+                    "description": "Footprint LED11",
+                    "pos": {
+                        "x": 139.0,
+                        "y": 107.5
+                    },
+                    "uuid": "d16bedb1-1a48-445a-a3e0-288899bf587b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA')",
+            "items": [
+                {
+                    "description": "Footprint LED12",
+                    "pos": {
+                        "x": 142.0,
+                        "y": 107.5
+                    },
+                    "uuid": "a02b2253-8197-41b4-b107-ae7140080a72"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA')",
+            "items": [
+                {
+                    "description": "Footprint LED13",
+                    "pos": {
+                        "x": 145.0,
+                        "y": 107.5
+                    },
+                    "uuid": "0a61da4f-4750-4564-b0dc-da8cd065af79"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA')",
+            "items": [
+                {
+                    "description": "Footprint LED14",
+                    "pos": {
+                        "x": 148.0,
+                        "y": 107.5
+                    },
+                    "uuid": "c1ccf527-09e8-403b-8d4b-d245e774b243"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA')",
+            "items": [
+                {
+                    "description": "Footprint LED15",
+                    "pos": {
+                        "x": 151.0,
+                        "y": 107.5
+                    },
+                    "uuid": "f227c6f4-4ecb-41ee-90dc-1954c2ba36a3"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA')",
+            "items": [
+                {
+                    "description": "Footprint LED16",
+                    "pos": {
+                        "x": 154.0,
+                        "y": 107.5
+                    },
+                    "uuid": "87005680-1add-403a-bc3c-a107b2220135"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA')",
+            "items": [
+                {
+                    "description": "Footprint LED17",
+                    "pos": {
+                        "x": 157.0,
+                        "y": 107.5
+                    },
+                    "uuid": "dc4e3450-ce54-46a2-8de1-067cd1ee8acb"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA')",
+            "items": [
+                {
+                    "description": "Footprint LED18",
+                    "pos": {
+                        "x": 160.0,
+                        "y": 107.5
+                    },
+                    "uuid": "8a85aaa8-737c-4eec-a99d-14362e86a29d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA')",
+            "items": [
+                {
+                    "description": "Footprint LED19",
+                    "pos": {
+                        "x": 163.0,
+                        "y": 107.5
+                    },
+                    "uuid": "24566b64-6e35-462f-b6eb-9e01db002007"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA')",
+            "items": [
+                {
+                    "description": "Footprint LED20",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 107.5
+                    },
+                    "uuid": "ba9d063d-b945-4272-98b4-2f2a96564b64"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA')",
+            "items": [
+                {
+                    "description": "Footprint LED21",
+                    "pos": {
+                        "x": 169.0,
+                        "y": 107.5
+                    },
+                    "uuid": "a36ad915-e9cd-42d3-8ade-40b56e79b0e3"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA')",
+            "items": [
+                {
+                    "description": "Footprint LED22",
+                    "pos": {
+                        "x": 172.0,
+                        "y": 107.5
+                    },
+                    "uuid": "a8a6ba90-0e9f-4122-941b-7fcc35288101"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA')",
+            "items": [
+                {
+                    "description": "Footprint LED23",
+                    "pos": {
+                        "x": 175.0,
+                        "y": 107.5
+                    },
+                    "uuid": "79ab5f8e-0b0c-4c9f-9cbc-d85d8a039d43"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA')",
+            "items": [
+                {
+                    "description": "Footprint LED24",
+                    "pos": {
+                        "x": 178.0,
+                        "y": 107.5
+                    },
+                    "uuid": "6b0903fa-b206-48fc-bd7b-2ae4f62cfa17"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA')",
+            "items": [
+                {
+                    "description": "Footprint LED25",
+                    "pos": {
+                        "x": 181.0,
+                        "y": 107.5
+                    },
+                    "uuid": "c9ea9cb9-ad68-4752-9aae-edbcd9cfdc29"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+            "items": [
+                {
+                    "description": "Footprint R1",
+                    "pos": {
+                        "x": 133.965957,
+                        "y": 107.701628
+                    },
+                    "uuid": "26519ac2-af03-402b-9ec6-474333ce8b22"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+            "items": [
+                {
+                    "description": "Footprint R2",
+                    "pos": {
+                        "x": 132.052941,
+                        "y": 110.37226
+                    },
+                    "uuid": "4dd48e0d-040b-408b-990c-4d1c9689523a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+            "items": [
+                {
+                    "description": "Footprint R3",
+                    "pos": {
+                        "x": 116.05,
+                        "y": 101.899999
+                    },
+                    "uuid": "fb029e6f-1b64-4131-96b5-231512c08a45"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+            "items": [
+                {
+                    "description": "Footprint R4",
+                    "pos": {
+                        "x": 117.75,
+                        "y": 101.899999
+                    },
+                    "uuid": "b0b436f9-83cb-4b56-8213-a1e481cd564e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+            "items": [
+                {
+                    "description": "Footprint R5",
+                    "pos": {
+                        "x": 104.747053,
+                        "y": 106.027052
+                    },
+                    "uuid": "4b8b0dc3-0559-40df-91b5-a80eb6330e00"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+            "items": [
+                {
+                    "description": "Footprint R6",
+                    "pos": {
+                        "x": 119.026409,
+                        "y": 113.334029
+                    },
+                    "uuid": "3a3fcdb2-f749-4134-aaee-980ebf21b9ba"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+            "items": [
+                {
+                    "description": "Footprint R7",
+                    "pos": {
+                        "x": 122.062405,
+                        "y": 102.1865
+                    },
+                    "uuid": "2ceade28-b8dd-4b06-b53a-7006db430dba"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+            "items": [
+                {
+                    "description": "Footprint R8",
+                    "pos": {
+                        "x": 115.76155,
+                        "y": 113.216792
+                    },
+                    "uuid": "47aadf3a-c7e1-4a06-bad0-e0ea212882b9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+            "items": [
+                {
+                    "description": "Footprint R9",
+                    "pos": {
+                        "x": 105.626208,
+                        "y": 113.760037
+                    },
+                    "uuid": "e0b23dd9-01dc-484d-9257-843136fa7d83"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+            "items": [
+                {
+                    "description": "Footprint R10",
+                    "pos": {
+                        "x": 105.47134,
+                        "y": 108.745464
+                    },
+                    "uuid": "5302a8a0-347c-4c2c-9d58-1165523247e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+            "items": [
+                {
+                    "description": "Footprint R11",
+                    "pos": {
+                        "x": 111.174046,
+                        "y": 108.093099
+                    },
+                    "uuid": "4d641756-bd8d-4c2e-8636-c8a42c355715"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Value (TP1) doesn't match symbol value (CLK)",
+            "items": [
+                {
+                    "description": "Footprint TP1",
+                    "pos": {
+                        "x": 131.269263,
+                        "y": 112.95065
+                    },
+                    "uuid": "e1560d2a-809e-4afb-88d2-6c427916b213"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint TP1",
+                    "pos": {
+                        "x": 131.269263,
+                        "y": 112.95065
+                    },
+                    "uuid": "e1560d2a-809e-4afb-88d2-6c427916b213"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'test point')",
+            "items": [
+                {
+                    "description": "Footprint TP1",
+                    "pos": {
+                        "x": 131.269263,
+                        "y": 112.95065
+                    },
+                    "uuid": "e1560d2a-809e-4afb-88d2-6c427916b213"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Value (TP2) doesn't match symbol value (DIO)",
+            "items": [
+                {
+                    "description": "Footprint TP2",
+                    "pos": {
+                        "x": 133.99621,
+                        "y": 113.249267
+                    },
+                    "uuid": "cfdc8b52-cc23-4c6c-95aa-6349dcf935a5"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint TP2",
+                    "pos": {
+                        "x": 133.99621,
+                        "y": 113.249267
+                    },
+                    "uuid": "cfdc8b52-cc23-4c6c-95aa-6349dcf935a5"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'test point')",
+            "items": [
+                {
+                    "description": "Footprint TP2",
+                    "pos": {
+                        "x": 133.99621,
+                        "y": 113.249267
+                    },
+                    "uuid": "cfdc8b52-cc23-4c6c-95aa-6349dcf935a5"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint TP3",
+                    "pos": {
+                        "x": 136.695827,
+                        "y": 113.249948
+                    },
+                    "uuid": "e4dbcc4d-b28e-4b95-bbe1-df832f9a4cd1"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'test point')",
+            "items": [
+                {
+                    "description": "Footprint TP3",
+                    "pos": {
+                        "x": 136.695827,
+                        "y": 113.249948
+                    },
+                    "uuid": "e4dbcc4d-b28e-4b95-bbe1-df832f9a4cd1"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Value (TP4) doesn't match symbol value (BOOT)",
+            "items": [
+                {
+                    "description": "Footprint TP4",
+                    "pos": {
+                        "x": 139.395264,
+                        "y": 113.249302
+                    },
+                    "uuid": "65b0448e-cf34-43dc-89fd-342373a7c4df"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint TP4",
+                    "pos": {
+                        "x": 139.395264,
+                        "y": 113.249302
+                    },
+                    "uuid": "65b0448e-cf34-43dc-89fd-342373a7c4df"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'test point')",
+            "items": [
+                {
+                    "description": "Footprint TP4",
+                    "pos": {
+                        "x": 139.395264,
+                        "y": 113.249302
+                    },
+                    "uuid": "65b0448e-cf34-43dc-89fd-342373a7c4df"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Value (TP5) doesn't match symbol value (TX)",
+            "items": [
+                {
+                    "description": "Footprint TP5",
+                    "pos": {
+                        "x": 142.094525,
+                        "y": 113.248468
+                    },
+                    "uuid": "c77d1a80-eafc-4872-a218-70e88613c6e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint TP5",
+                    "pos": {
+                        "x": 142.094525,
+                        "y": 113.248468
+                    },
+                    "uuid": "c77d1a80-eafc-4872-a218-70e88613c6e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'test point')",
+            "items": [
+                {
+                    "description": "Footprint TP5",
+                    "pos": {
+                        "x": 142.094525,
+                        "y": 113.248468
+                    },
+                    "uuid": "c77d1a80-eafc-4872-a218-70e88613c6e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Value (TP6) doesn't match symbol value (RX)",
+            "items": [
+                {
+                    "description": "Footprint TP6",
+                    "pos": {
+                        "x": 144.793687,
+                        "y": 113.249379
+                    },
+                    "uuid": "2f48b4a6-b1f8-4594-82da-a5790ba20fb6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint TP6",
+                    "pos": {
+                        "x": 144.793687,
+                        "y": 113.249379
+                    },
+                    "uuid": "2f48b4a6-b1f8-4594-82da-a5790ba20fb6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'test point')",
+            "items": [
+                {
+                    "description": "Footprint TP6",
+                    "pos": {
+                        "x": 144.793687,
+                        "y": 113.249379
+                    },
+                    "uuid": "2f48b4a6-b1f8-4594-82da-a5790ba20fb6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint TP7",
+                    "pos": {
+                        "x": 147.492303,
+                        "y": 113.248247
+                    },
+                    "uuid": "8bd36906-a10f-45d2-ab05-9fbbe8c4e018"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'test point')",
+            "items": [
+                {
+                    "description": "Footprint TP7",
+                    "pos": {
+                        "x": 147.492303,
+                        "y": 113.248247
+                    },
+                    "uuid": "8bd36906-a10f-45d2-ab05-9fbbe8c4e018"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'https://www.diodes.com/assets/Datasheets/AP2112.pdf')",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 128.133942,
+                        "y": 105.114703
+                    },
+                    "uuid": "27adbf56-9ffc-4657-9fb9-2ec8c447fff7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf')",
+            "items": [
+                {
+                    "description": "Footprint U2",
+                    "pos": {
+                        "x": 117.0,
+                        "y": 107.5
+                    },
+                    "uuid": "6629249e-1925-4e0d-97cd-ecb81f497491"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Four pin crystal, GND on pins 2 and 4')",
+            "items": [
+                {
+                    "description": "Footprint Y1",
+                    "pos": {
+                        "x": 126.383375,
+                        "y": 112.45463
+                    },
+                    "uuid": "67395b56-eca5-4269-b9b9-41e9592942ff"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        }
+    ],
+    "source": "indicator_lite_v1_25LX.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Value field of TP1 (CLK)",
+                    "pos": {
+                        "x": 131.269263,
+                        "y": 111.65065
+                    },
+                    "uuid": "4fcdc0f9-ae2f-4da3-8261-55158ba915e0"
+                },
+                {
+                    "description": "Pad 1 [/CC2] of R2 on B.Cu",
+                    "pos": {
+                        "x": 131.227941,
+                        "y": 110.37226
+                    },
+                    "uuid": "7aad0067-b0cf-459f-a37f-73e7d000c109"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}
