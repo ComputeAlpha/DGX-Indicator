@@ -50,6 +50,8 @@
 		)
 		(capping no)
 		(filling no)
+		(aux_axis_origin 99.975 115.025)
+		(grid_origin 99.975 115.025)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -13858,6 +13860,18 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "26e3a524-f6d5-4625-9da7-fd174bad763c")
+	)
+	(gr_text "DGX-Indicator-Lite v1.0.0"
+		(at 168.5 107.5 0)
+		(layer "B.SilkS")
+		(uuid "13fd249d-36b0-4967-9f43-55dc208c7382")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.22)
+			)
+			(justify mirror)
+		)
 	)
 	(segment
 		(start 127.675 108.125)
