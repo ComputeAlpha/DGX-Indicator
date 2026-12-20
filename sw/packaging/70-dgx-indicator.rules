@@ -1,0 +1,4 @@
+# DGX-Indicator USB displays (firmware reports iProduct "DGX Indicator ...").
+#  - keep ModemManager from probing the port with AT commands
+#  - stable symlink: /dev/dgx-indicator-<serial>
+SUBSYSTEM=="tty", ATTRS{product}=="DGX Indicator*", ENV{ID_MM_DEVICE_IGNORE}="1", GROUP="dialout", MODE="0660", SYMLINK+="dgx-indicator-$env{ID_SERIAL_SHORT}"

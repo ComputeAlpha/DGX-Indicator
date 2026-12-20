@@ -1,0 +1,39 @@
+[Unit]
+Description=DGX-Indicator host daemon (CPU/RAM/SSD/GPU utilisation to USB LED display)
+Documentation=file:@CMAKE_INSTALL_FULL_DATADIR@/dgx-indicator/protocol/PROTOCOL.md
+After=systemd-udevd.service nvidia-persistenced.service
+Wants=systemd-udevd.service
+
+[Service]
+Type=simple
+ExecStart=@DGXI_BINARY_PATH@ --config @DGXI_CONFIG_PATH@
+ExecReload=/bin/kill -HUP $MAINPID
+Restart=always
+RestartSec=2
+Nice=5
+
+# Unprivileged: serial access via dialout, NVML via /dev/nvidia* (world-rw).
+DynamicUser=yes
+SupplementaryGroups=dialout
+
+# Hardening. /home stays visible read-only so its filesystem usage can be read.
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=read-only
+PrivateTmp=yes
+ProtectKernelModules=yes
+ProtectKernelTunables=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectHostname=yes
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+RestrictAddressFamilies=AF_UNIX AF_NETLINK
+SystemCallArchitectures=native
+CapabilityBoundingSet=
+MemoryMax=64M
+
+[Install]
+WantedBy=multi-user.target
